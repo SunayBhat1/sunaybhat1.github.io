@@ -129,7 +129,7 @@
   "attempted_calls": 128,
   "cost_usd": 0.644053,
   "accounted_usd": 0.644053,
-  "official_status": "pending_release",
+  "official_status": "available",
   "ballot_normalization": "Use seat metadata for omitted labels and retain the first 12 supplied rationales. Validate original ranking names, order, length and uniqueness.",
   "source": {
     "site": "CollegeFootballData.com",
@@ -444,5 +444,12 @@
     "accounted_usd": 3.704988,
     "calls": 27,
     "public_artifacts_url": "https://github.com/SunayBhat1/sunaybhat1.github.io/tree/988d0ffa4405e28047605a217278c3fd635a16e0/data/ballots/2026-11-24/council-v1"
+  },
+  "official_comparison": {
+    "status": "available",
+    "release_id": "2026-11-24",
+    "source_url": "https://collegefootballplayoff.com/news/2026/11/24/rankings",
+    "scorecard": "data/scorecard.json",
+    "forecast_sha256": "e93d326814d17ab3114b002c6b62aa9f223514777361baa62e47a5b94806f36f"
   }
 }

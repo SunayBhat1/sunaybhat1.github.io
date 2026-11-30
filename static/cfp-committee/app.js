@@ -109,7 +109,7 @@ if (!info) {
     "Packet frozen "+fmtTime(p.source.fetched_at_utc)+".",
     "Balloting "+fmtTime(p.started_at_utc)+" to "+fmtTime(p.finished_at_utc)+".",
     locked ? "GitHub lock verified "+fmtTime(p.lock.verified_at_utc)+"." : "GitHub timestamp proof pending.",
-    "Target CFP release "+p.release_id+". Official comparison is added after release.",
+    p.official_status === "available" ? "Official CFP rankings released "+p.release_id+"." : "Target CFP release "+p.release_id+".",
   ]) $("timeline").append(el("li",sentence));
   if (locked) {
     const destination = p.lock.public_artifacts_url ?? p.lock.url;

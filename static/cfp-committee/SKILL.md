@@ -57,3 +57,7 @@ The 14 persona ballots are cast once and summed as Model Polls. Three separate c
 The experiment used CollegeFootballData.com. The publisher's API terms restrict bulk redistribution of source records, so this bundle contains derived outputs, validation counts, the input fingerprint, and prompt metadata. To build your own input packet, get your own authorized API key from [CFBD](https://collegefootballdata.com/key) and use the source API with a season-2026 cutoff of November 21, 2026 in America/New_York. Use the AP poll released November 22 (CFBD week 13) and the CFP poll released November 17. Include eligible teams from both polls plus FBS teams with at most two overall losses, and join provider opening point spreads by game ID. Compare exact inputs to the frozen packet fingerprint. An independent download may differ due to timing, upstream corrections, or ratings snapshots. Verify exact reproduction by comparing SHA-256 fingerprints.
 
 Never send an API key to this dashboard or place one in an agent prompt. This skill consumes downloadable files and requires no credentials.
+
+## Official results
+
+Nov. 24 has an official scorecard. Use `results.json → official` for the verified rankings, `scorecard.json` for aggregate and per-ballot metrics, and `team-ranks.csv` to compare every headline forecast with the actual ranks. The chart reports the mean absolute difference across the official top 25. Unranked teams count as No. 26.

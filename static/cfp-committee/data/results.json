@@ -130,7 +130,7 @@
     "attempted_calls": 128,
     "cost_usd": 0.644053,
     "accounted_usd": 0.644053,
-    "official_status": "pending_release",
+    "official_status": "available",
     "ballot_normalization": "Use seat metadata for omitted labels and retain the first 12 supplied rationales. Validate original ranking names, order, length and uniqueness.",
     "source": {
       "site": "CollegeFootballData.com",
@@ -178,7 +178,14 @@
       "url": "https://github.com/SunayBhat1/CFPLLM/tree/lock/2026-11-24-full-v3-02361a0d",
       "public_artifacts_url": "https://github.com/SunayBhat1/sunaybhat1.github.io/tree/988d0ffa4405e28047605a217278c3fd635a16e0/data/ballots/2026-11-24/weekly-panel-v3"
     },
-    "all_committees_valid_ballots": 138
+    "all_committees_valid_ballots": 138,
+    "official_comparison": {
+      "status": "available",
+      "release_id": "2026-11-24",
+      "source_url": "https://collegefootballplayoff.com/news/2026/11/24/rankings",
+      "scorecard": "data/scorecard.json",
+      "forecast_sha256": "e93d326814d17ab3114b002c6b62aa9f223514777361baa62e47a5b94806f36f"
+    }
   },
   "model_names": {
     "luna": "GPT‑6 Luna",
@@ -848,6 +855,11 @@
             "top_15_mae": 1.733333,
             "top_12_overlap": "11/12",
             "seed_mae": 1.833333
+          },
+          "Official CFP": {
+            "kendall_tau_b": 0.818031,
+            "spearman": 0.943643,
+            "top_12_overlap": "11/12"
           }
         },
         "mixed|0.7": {
@@ -864,6 +876,11 @@
             "top_15_mae": 2.0,
             "top_12_overlap": "11/12",
             "seed_mae": 2.166667
+          },
+          "Official CFP": {
+            "kendall_tau_b": 0.831387,
+            "spearman": 0.948259,
+            "top_12_overlap": "11/12"
           }
         }
       }
@@ -901,6 +918,11 @@
             "top_15_mae": 1.733333,
             "top_12_overlap": "11/12",
             "seed_mae": 2.0
+          },
+          "Official CFP": {
+            "kendall_tau_b": 0.79132,
+            "spearman": 0.924409,
+            "top_12_overlap": "11/12"
           }
         },
         "mixed|0.7": {
@@ -917,6 +939,11 @@
             "top_15_mae": 1.866667,
             "top_12_overlap": "11/12",
             "seed_mae": 2.083333
+          },
+          "Official CFP": {
+            "kendall_tau_b": 0.79398,
+            "spearman": 0.925327,
+            "top_12_overlap": "11/12"
           }
         }
       }
@@ -954,6 +981,11 @@
             "top_15_mae": 2.133333,
             "top_12_overlap": "11/12",
             "seed_mae": 2.083333
+          },
+          "Official CFP": {
+            "kendall_tau_b": 0.818031,
+            "spearman": 0.942104,
+            "top_12_overlap": "11/12"
           }
         },
         "mixed|0.7": {
@@ -970,6 +1002,11 @@
             "top_15_mae": 2.066667,
             "top_12_overlap": "11/12",
             "seed_mae": 2.25
+          },
+          "Official CFP": {
+            "kendall_tau_b": 0.831387,
+            "spearman": 0.949798,
+            "top_12_overlap": "11/12"
           }
         }
       }
@@ -1007,6 +1044,11 @@
             "top_15_mae": 2.133333,
             "top_12_overlap": "11/12",
             "seed_mae": 2.416667
+          },
+          "Official CFP": {
+            "kendall_tau_b": 0.726977,
+            "spearman": 0.892225,
+            "top_12_overlap": "11/12"
           }
         },
         "mixed|0.7": {
@@ -1023,6 +1065,11 @@
             "top_15_mae": 2.133333,
             "top_12_overlap": "11/12",
             "seed_mae": 2.416667
+          },
+          "Official CFP": {
+            "kendall_tau_b": 0.724542,
+            "spearman": 0.886709,
+            "top_12_overlap": "11/12"
           }
         }
       }
@@ -17627,5 +17674,112 @@
     "accounted_usd": 3.704988,
     "calls": 27,
     "public_artifacts_url": "https://github.com/SunayBhat1/sunaybhat1.github.io/tree/988d0ffa4405e28047605a217278c3fd635a16e0/data/ballots/2026-11-24/council-v1"
+  },
+  "official": {
+    "release_id": "2026-11-24",
+    "source_url": "https://collegefootballplayoff.com/news/2026/11/24/rankings",
+    "verified_against": "CollegeFootballData, 2026 Week 13 Playoff Committee Rankings",
+    "rankings": [
+      {
+        "rank": 1,
+        "team": "Georgia"
+      },
+      {
+        "rank": 2,
+        "team": "Utah"
+      },
+      {
+        "rank": 3,
+        "team": "Texas"
+      },
+      {
+        "rank": 4,
+        "team": "Notre Dame"
+      },
+      {
+        "rank": 5,
+        "team": "Tennessee"
+      },
+      {
+        "rank": 6,
+        "team": "Alabama"
+      },
+      {
+        "rank": 7,
+        "team": "Miami"
+      },
+      {
+        "rank": 8,
+        "team": "Wake Forest"
+      },
+      {
+        "rank": 9,
+        "team": "UCLA"
+      },
+      {
+        "rank": 10,
+        "team": "BYU"
+      },
+      {
+        "rank": 11,
+        "team": "Texas Tech"
+      },
+      {
+        "rank": 12,
+        "team": "Oregon"
+      },
+      {
+        "rank": 13,
+        "team": "Iowa"
+      },
+      {
+        "rank": 14,
+        "team": "Indiana"
+      },
+      {
+        "rank": 15,
+        "team": "USC"
+      },
+      {
+        "rank": 16,
+        "team": "Arizona"
+      },
+      {
+        "rank": 17,
+        "team": "Oklahoma"
+      },
+      {
+        "rank": 18,
+        "team": "Houston"
+      },
+      {
+        "rank": 19,
+        "team": "Louisville"
+      },
+      {
+        "rank": 20,
+        "team": "Florida"
+      },
+      {
+        "rank": 21,
+        "team": "Ohio State"
+      },
+      {
+        "rank": 22,
+        "team": "Ole Miss"
+      },
+      {
+        "rank": 23,
+        "team": "Missouri"
+      },
+      {
+        "rank": 24,
+        "team": "Washington"
+      },
+      {
+        "rank": 25,
+        "team": "Nebraska"
+      }
+    ]
   }
 }
