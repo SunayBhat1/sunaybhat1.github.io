@@ -1,0 +1,5590 @@
+{
+  "release_id": "2026-11-24",
+  "official_source": "https://collegefootballplayoff.com/news/2026/11/24/rankings",
+  "forecast_url": "https://sunaybhat.me/cfp-committee/",
+  "forecast_sha256": "e93d326814d17ab3114b002c6b62aa9f223514777361baa62e47a5b94806f36f",
+  "packet_sha256": "02361a0d858b38cda40e19bbf4848cc1e63a629e9db32c7d9ac864076afc36ff",
+  "headline": {
+    "packet_only": {
+      "model_poll": {
+        "ranking": [
+          "Georgia",
+          "Utah",
+          "Notre Dame",
+          "Miami",
+          "Texas",
+          "Alabama",
+          "Tennessee",
+          "Indiana",
+          "UCLA",
+          "Texas Tech",
+          "Oregon",
+          "Wake Forest",
+          "BYU",
+          "Iowa",
+          "Ohio State",
+          "USC",
+          "Louisville",
+          "Arizona",
+          "Oklahoma",
+          "Houston",
+          "Boise State",
+          "Ole Miss",
+          "Missouri",
+          "Florida",
+          "Kentucky"
+        ],
+        "score": {
+          "spearman": 0.943643,
+          "kendall_tau_b": 0.818031,
+          "top_15_mae": 1.666667,
+          "top_12_overlap": "11/12",
+          "seed_mae": 1.416667,
+          "top_25_mae": 1.84,
+          "top_25_overlap": 23,
+          "top_12_matches": 11,
+          "top_4_matches": 3,
+          "exact_ranks": 6,
+          "missed_top12": [
+            "BYU"
+          ],
+          "extra_top12": [
+            "Indiana"
+          ]
+        }
+      },
+      "final_council": {
+        "ranking": [
+          "Georgia",
+          "Utah",
+          "Notre Dame",
+          "Miami",
+          "Texas",
+          "Tennessee",
+          "Alabama",
+          "UCLA",
+          "Indiana",
+          "Texas Tech",
+          "Wake Forest",
+          "BYU",
+          "Oregon",
+          "Ohio State",
+          "Iowa",
+          "USC",
+          "Louisville",
+          "Arizona",
+          "Houston",
+          "Oklahoma",
+          "Boise State",
+          "Ole Miss",
+          "Florida",
+          "Missouri",
+          "Liberty"
+        ],
+        "score": {
+          "spearman": 0.948259,
+          "kendall_tau_b": 0.838065,
+          "top_15_mae": 1.6,
+          "top_12_overlap": "11/12",
+          "seed_mae": 1.333333,
+          "top_25_mae": 1.84,
+          "top_25_overlap": 23,
+          "top_12_matches": 11,
+          "top_4_matches": 3,
+          "exact_ranks": 3,
+          "missed_top12": [
+            "Oregon"
+          ],
+          "extra_top12": [
+            "Indiana"
+          ]
+        }
+      },
+      "council_individual": {
+        "proposed": {
+          "sol": {
+            "ranking": [
+              "Georgia",
+              "Utah",
+              "Notre Dame",
+              "Miami",
+              "Texas",
+              "Tennessee",
+              "Alabama",
+              "UCLA",
+              "Texas Tech",
+              "Wake Forest",
+              "BYU",
+              "Oregon",
+              "Indiana",
+              "USC",
+              "Ohio State",
+              "Iowa",
+              "Oklahoma",
+              "Arizona",
+              "Houston",
+              "Boise State",
+              "Missouri",
+              "Florida",
+              "Ole Miss",
+              "Louisville",
+              "Liberty"
+            ],
+            "score": {
+              "spearman": 0.9598,
+              "kendall_tau_b": 0.858098,
+              "top_15_mae": 1.266667,
+              "top_12_overlap": "12/12",
+              "seed_mae": 1.166667,
+              "top_25_mae": 1.64,
+              "top_25_overlap": 23,
+              "top_12_matches": 12,
+              "top_4_matches": 3,
+              "exact_ranks": 4,
+              "missed_top12": [],
+              "extra_top12": []
+            }
+          },
+          "sonnet": {
+            "ranking": [
+              "Georgia",
+              "Utah",
+              "Notre Dame",
+              "Miami",
+              "Texas",
+              "Alabama",
+              "Tennessee",
+              "Indiana",
+              "UCLA",
+              "Texas Tech",
+              "BYU",
+              "Wake Forest",
+              "Oregon",
+              "Ohio State",
+              "Iowa",
+              "USC",
+              "Louisville",
+              "Arizona",
+              "Houston",
+              "Oklahoma",
+              "Boise State",
+              "Ole Miss",
+              "Missouri",
+              "Florida",
+              "Kentucky"
+            ],
+            "score": {
+              "spearman": 0.939796,
+              "kendall_tau_b": 0.811353,
+              "top_15_mae": 1.6,
+              "top_12_overlap": "11/12",
+              "seed_mae": 1.25,
+              "top_25_mae": 1.84,
+              "top_25_overlap": 23,
+              "top_12_matches": 11,
+              "top_4_matches": 3,
+              "exact_ranks": 6,
+              "missed_top12": [
+                "Oregon"
+              ],
+              "extra_top12": [
+                "Indiana"
+              ]
+            }
+          },
+          "hydrogen": {
+            "ranking": [
+              "Georgia",
+              "Utah",
+              "Notre Dame",
+              "Miami",
+              "Texas",
+              "Tennessee",
+              "Alabama",
+              "Wake Forest",
+              "Indiana",
+              "UCLA",
+              "Texas Tech",
+              "BYU",
+              "Oregon",
+              "Ohio State",
+              "Iowa",
+              "USC",
+              "Louisville",
+              "Arizona",
+              "Houston",
+              "Oklahoma",
+              "Boise State",
+              "Ole Miss",
+              "Florida",
+              "Missouri",
+              "Liberty"
+            ],
+            "score": {
+              "spearman": 0.952106,
+              "kendall_tau_b": 0.85142,
+              "top_15_mae": 1.333333,
+              "top_12_overlap": "11/12",
+              "seed_mae": 1.0,
+              "top_25_mae": 1.68,
+              "top_25_overlap": 23,
+              "top_12_matches": 11,
+              "top_4_matches": 3,
+              "exact_ranks": 5,
+              "missed_top12": [
+                "Oregon"
+              ],
+              "extra_top12": [
+                "Indiana"
+              ]
+            }
+          }
+        },
+        "revised": {
+          "sol": {
+            "ranking": [
+              "Georgia",
+              "Utah",
+              "Notre Dame",
+              "Miami",
+              "Texas",
+              "Tennessee",
+              "Alabama",
+              "UCLA",
+              "Texas Tech",
+              "Wake Forest",
+              "BYU",
+              "Oregon",
+              "Indiana",
+              "USC",
+              "Ohio State",
+              "Iowa",
+              "Oklahoma",
+              "Arizona",
+              "Houston",
+              "Boise State",
+              "Missouri",
+              "Florida",
+              "Ole Miss",
+              "Louisville",
+              "Liberty"
+            ],
+            "score": {
+              "spearman": 0.9598,
+              "kendall_tau_b": 0.858098,
+              "top_15_mae": 1.266667,
+              "top_12_overlap": "12/12",
+              "seed_mae": 1.166667,
+              "top_25_mae": 1.64,
+              "top_25_overlap": 23,
+              "top_12_matches": 12,
+              "top_4_matches": 3,
+              "exact_ranks": 4,
+              "missed_top12": [],
+              "extra_top12": []
+            }
+          },
+          "sonnet": {
+            "ranking": [
+              "Georgia",
+              "Utah",
+              "Notre Dame",
+              "Miami",
+              "Texas",
+              "Tennessee",
+              "Alabama",
+              "UCLA",
+              "Indiana",
+              "Texas Tech",
+              "Wake Forest",
+              "BYU",
+              "Oregon",
+              "Ohio State",
+              "Iowa",
+              "USC",
+              "Louisville",
+              "Arizona",
+              "Houston",
+              "Oklahoma",
+              "Boise State",
+              "Ole Miss",
+              "Florida",
+              "Missouri",
+              "Kentucky"
+            ],
+            "score": {
+              "spearman": 0.948259,
+              "kendall_tau_b": 0.838065,
+              "top_15_mae": 1.6,
+              "top_12_overlap": "11/12",
+              "seed_mae": 1.333333,
+              "top_25_mae": 1.84,
+              "top_25_overlap": 23,
+              "top_12_matches": 11,
+              "top_4_matches": 3,
+              "exact_ranks": 3,
+              "missed_top12": [
+                "Oregon"
+              ],
+              "extra_top12": [
+                "Indiana"
+              ]
+            }
+          },
+          "hydrogen": {
+            "ranking": [
+              "Georgia",
+              "Utah",
+              "Notre Dame",
+              "Miami",
+              "Texas",
+              "Tennessee",
+              "Alabama",
+              "Wake Forest",
+              "Indiana",
+              "UCLA",
+              "Texas Tech",
+              "BYU",
+              "Oregon",
+              "Ohio State",
+              "Iowa",
+              "USC",
+              "Louisville",
+              "Arizona",
+              "Houston",
+              "Oklahoma",
+              "Boise State",
+              "Ole Miss",
+              "Florida",
+              "Missouri",
+              "Liberty"
+            ],
+            "score": {
+              "spearman": 0.952106,
+              "kendall_tau_b": 0.85142,
+              "top_15_mae": 1.333333,
+              "top_12_overlap": "11/12",
+              "seed_mae": 1.0,
+              "top_25_mae": 1.68,
+              "top_25_overlap": 23,
+              "top_12_matches": 11,
+              "top_4_matches": 3,
+              "exact_ranks": 5,
+              "missed_top12": [
+                "Oregon"
+              ],
+              "extra_top12": [
+                "Indiana"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "statistical_search": {
+      "model_poll": {
+        "ranking": [
+          "Georgia",
+          "Utah",
+          "Notre Dame",
+          "Miami",
+          "Texas",
+          "Alabama",
+          "Tennessee",
+          "Texas Tech",
+          "Wake Forest",
+          "UCLA",
+          "Indiana",
+          "BYU",
+          "Oregon",
+          "Iowa",
+          "USC",
+          "Louisville",
+          "Arizona",
+          "Oklahoma",
+          "Boise State",
+          "Houston",
+          "Ohio State",
+          "Ole Miss",
+          "Florida",
+          "Missouri",
+          "Liberty"
+        ],
+        "score": {
+          "spearman": 0.975957,
+          "kendall_tau_b": 0.891487,
+          "top_15_mae": 1.333333,
+          "top_12_overlap": "11/12",
+          "seed_mae": 1.333333,
+          "top_25_mae": 1.36,
+          "top_25_overlap": 23,
+          "top_12_matches": 11,
+          "top_4_matches": 3,
+          "exact_ranks": 6,
+          "missed_top12": [
+            "Oregon"
+          ],
+          "extra_top12": [
+            "Indiana"
+          ]
+        }
+      },
+      "final_council": {
+        "ranking": [
+          "Georgia",
+          "Utah",
+          "Notre Dame",
+          "Miami",
+          "Texas",
+          "Tennessee",
+          "Alabama",
+          "Wake Forest",
+          "Texas Tech",
+          "UCLA",
+          "BYU",
+          "Indiana",
+          "Oregon",
+          "Iowa",
+          "USC",
+          "Arizona",
+          "Houston",
+          "Louisville",
+          "Oklahoma",
+          "Boise State",
+          "Ohio State",
+          "Florida",
+          "Ole Miss",
+          "Missouri",
+          "Liberty"
+        ],
+        "score": {
+          "spearman": 0.985959,
+          "kendall_tau_b": 0.924876,
+          "top_15_mae": 1.066667,
+          "top_12_overlap": "11/12",
+          "seed_mae": 1.083333,
+          "top_25_mae": 1.08,
+          "top_25_overlap": 23,
+          "top_12_matches": 11,
+          "top_4_matches": 3,
+          "exact_ranks": 6,
+          "missed_top12": [
+            "Oregon"
+          ],
+          "extra_top12": [
+            "Indiana"
+          ]
+        }
+      },
+      "council_individual": {
+        "proposed": {
+          "sol": {
+            "ranking": [
+              "Georgia",
+              "Utah",
+              "Notre Dame",
+              "Miami",
+              "Texas",
+              "Tennessee",
+              "Alabama",
+              "Wake Forest",
+              "UCLA",
+              "Texas Tech",
+              "BYU",
+              "Indiana",
+              "Oregon",
+              "Iowa",
+              "USC",
+              "Ohio State",
+              "Oklahoma",
+              "Arizona",
+              "Houston",
+              "Missouri",
+              "Florida",
+              "Ole Miss",
+              "Louisville",
+              "Boise State",
+              "Liberty"
+            ],
+            "score": {
+              "spearman": 0.969033,
+              "kendall_tau_b": 0.878131,
+              "top_15_mae": 0.933333,
+              "top_12_overlap": "11/12",
+              "seed_mae": 0.916667,
+              "top_25_mae": 1.32,
+              "top_25_overlap": 23,
+              "top_12_matches": 11,
+              "top_4_matches": 3,
+              "exact_ranks": 7,
+              "missed_top12": [
+                "Oregon"
+              ],
+              "extra_top12": [
+                "Indiana"
+              ]
+            }
+          },
+          "sonnet": {
+            "ranking": [
+              "Georgia",
+              "Utah",
+              "Notre Dame",
+              "Miami",
+              "Texas",
+              "Tennessee",
+              "Alabama",
+              "Texas Tech",
+              "Wake Forest",
+              "UCLA",
+              "BYU",
+              "Indiana",
+              "Oregon",
+              "Iowa",
+              "USC",
+              "Arizona",
+              "Houston",
+              "Louisville",
+              "Oklahoma",
+              "Boise State",
+              "Ohio State",
+              "Florida",
+              "Ole Miss",
+              "Missouri",
+              "Liberty"
+            ],
+            "score": {
+              "spearman": 0.983651,
+              "kendall_tau_b": 0.918198,
+              "top_15_mae": 1.2,
+              "top_12_overlap": "11/12",
+              "seed_mae": 1.25,
+              "top_25_mae": 1.16,
+              "top_25_overlap": 23,
+              "top_12_matches": 11,
+              "top_4_matches": 3,
+              "exact_ranks": 5,
+              "missed_top12": [
+                "Oregon"
+              ],
+              "extra_top12": [
+                "Indiana"
+              ]
+            }
+          },
+          "hydrogen": {
+            "ranking": [
+              "Georgia",
+              "Utah",
+              "Notre Dame",
+              "Miami",
+              "Texas",
+              "Tennessee",
+              "Alabama",
+              "Wake Forest",
+              "Texas Tech",
+              "UCLA",
+              "Indiana",
+              "BYU",
+              "Oregon",
+              "Iowa",
+              "USC",
+              "Louisville",
+              "Arizona",
+              "Houston",
+              "Oklahoma",
+              "Boise State",
+              "Ohio State",
+              "Ole Miss",
+              "Florida",
+              "Missouri",
+              "Liberty"
+            ],
+            "score": {
+              "spearman": 0.978265,
+              "kendall_tau_b": 0.898165,
+              "top_15_mae": 1.2,
+              "top_12_overlap": "11/12",
+              "seed_mae": 1.166667,
+              "top_25_mae": 1.24,
+              "top_25_overlap": 23,
+              "top_12_matches": 11,
+              "top_4_matches": 3,
+              "exact_ranks": 7,
+              "missed_top12": [
+                "Oregon"
+              ],
+              "extra_top12": [
+                "Indiana"
+              ]
+            }
+          }
+        },
+        "revised": {
+          "sol": {
+            "ranking": [
+              "Georgia",
+              "Utah",
+              "Notre Dame",
+              "Miami",
+              "Texas",
+              "Tennessee",
+              "Alabama",
+              "Wake Forest",
+              "UCLA",
+              "Texas Tech",
+              "BYU",
+              "Indiana",
+              "Oregon",
+              "Iowa",
+              "USC",
+              "Ohio State",
+              "Arizona",
+              "Houston",
+              "Oklahoma",
+              "Missouri",
+              "Florida",
+              "Ole Miss",
+              "Louisville",
+              "Boise State",
+              "Liberty"
+            ],
+            "score": {
+              "spearman": 0.969033,
+              "kendall_tau_b": 0.878131,
+              "top_15_mae": 0.933333,
+              "top_12_overlap": "11/12",
+              "seed_mae": 0.916667,
+              "top_25_mae": 1.32,
+              "top_25_overlap": 23,
+              "top_12_matches": 11,
+              "top_4_matches": 3,
+              "exact_ranks": 7,
+              "missed_top12": [
+                "Oregon"
+              ],
+              "extra_top12": [
+                "Indiana"
+              ]
+            }
+          },
+          "sonnet": {
+            "ranking": [
+              "Georgia",
+              "Utah",
+              "Notre Dame",
+              "Miami",
+              "Texas",
+              "Tennessee",
+              "Alabama",
+              "Wake Forest",
+              "Texas Tech",
+              "UCLA",
+              "BYU",
+              "Indiana",
+              "Oregon",
+              "Iowa",
+              "USC",
+              "Arizona",
+              "Houston",
+              "Louisville",
+              "Oklahoma",
+              "Boise State",
+              "Ohio State",
+              "Florida",
+              "Ole Miss",
+              "Missouri",
+              "Liberty"
+            ],
+            "score": {
+              "spearman": 0.985959,
+              "kendall_tau_b": 0.924876,
+              "top_15_mae": 1.066667,
+              "top_12_overlap": "11/12",
+              "seed_mae": 1.083333,
+              "top_25_mae": 1.08,
+              "top_25_overlap": 23,
+              "top_12_matches": 11,
+              "top_4_matches": 3,
+              "exact_ranks": 6,
+              "missed_top12": [
+                "Oregon"
+              ],
+              "extra_top12": [
+                "Indiana"
+              ]
+            }
+          },
+          "hydrogen": {
+            "ranking": [
+              "Georgia",
+              "Utah",
+              "Notre Dame",
+              "Miami",
+              "Texas",
+              "Tennessee",
+              "Alabama",
+              "Wake Forest",
+              "Texas Tech",
+              "UCLA",
+              "Indiana",
+              "BYU",
+              "Oregon",
+              "Iowa",
+              "USC",
+              "Louisville",
+              "Arizona",
+              "Houston",
+              "Oklahoma",
+              "Boise State",
+              "Ohio State",
+              "Ole Miss",
+              "Florida",
+              "Missouri",
+              "Liberty"
+            ],
+            "score": {
+              "spearman": 0.978265,
+              "kendall_tau_b": 0.898165,
+              "top_15_mae": 1.2,
+              "top_12_overlap": "11/12",
+              "seed_mae": 1.166667,
+              "top_25_mae": 1.24,
+              "top_25_overlap": 23,
+              "top_12_matches": 11,
+              "top_4_matches": 3,
+              "exact_ranks": 7,
+              "missed_top12": [
+                "Oregon"
+              ],
+              "extra_top12": [
+                "Indiana"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "pundit_search": {
+      "model_poll": {
+        "ranking": [
+          "Georgia",
+          "Utah",
+          "Notre Dame",
+          "Texas",
+          "Miami",
+          "Alabama",
+          "Tennessee",
+          "Wake Forest",
+          "Texas Tech",
+          "UCLA",
+          "Indiana",
+          "BYU",
+          "Oregon",
+          "Iowa",
+          "Arizona",
+          "USC",
+          "Oklahoma",
+          "Louisville",
+          "Houston",
+          "Ole Miss",
+          "Florida",
+          "Boise State",
+          "Ohio State",
+          "Missouri",
+          "Liberty"
+        ],
+        "score": {
+          "spearman": 0.98442,
+          "kendall_tau_b": 0.91152,
+          "top_15_mae": 1.133333,
+          "top_12_overlap": "11/12",
+          "seed_mae": 1.0,
+          "top_25_mae": 1.16,
+          "top_25_overlap": 23,
+          "top_12_matches": 11,
+          "top_4_matches": 4,
+          "exact_ranks": 5,
+          "missed_top12": [
+            "Oregon"
+          ],
+          "extra_top12": [
+            "Indiana"
+          ]
+        }
+      },
+      "final_council": {
+        "ranking": [
+          "Georgia",
+          "Utah",
+          "Notre Dame",
+          "Miami",
+          "Texas",
+          "Tennessee",
+          "Alabama",
+          "Wake Forest",
+          "Texas Tech",
+          "BYU",
+          "UCLA",
+          "Indiana",
+          "Oregon",
+          "Iowa",
+          "USC",
+          "Arizona",
+          "Houston",
+          "Louisville",
+          "Oklahoma",
+          "Ohio State",
+          "Ole Miss",
+          "Florida",
+          "Missouri",
+          "Boise State",
+          "Liberty"
+        ],
+        "score": {
+          "spearman": 0.983651,
+          "kendall_tau_b": 0.91152,
+          "top_15_mae": 1.066667,
+          "top_12_overlap": "11/12",
+          "seed_mae": 1.083333,
+          "top_25_mae": 1.08,
+          "top_25_overlap": 23,
+          "top_12_matches": 11,
+          "top_4_matches": 3,
+          "exact_ranks": 7,
+          "missed_top12": [
+            "Oregon"
+          ],
+          "extra_top12": [
+            "Indiana"
+          ]
+        }
+      },
+      "council_individual": {
+        "proposed": {
+          "sol": {
+            "ranking": [
+              "Georgia",
+              "Utah",
+              "Notre Dame",
+              "Miami",
+              "Texas",
+              "Tennessee",
+              "Alabama",
+              "Wake Forest",
+              "UCLA",
+              "Texas Tech",
+              "BYU",
+              "Oregon",
+              "Indiana",
+              "Iowa",
+              "USC",
+              "Ohio State",
+              "Arizona",
+              "Houston",
+              "Oklahoma",
+              "Missouri",
+              "Florida",
+              "Ole Miss",
+              "Louisville",
+              "Boise State",
+              "Liberty"
+            ],
+            "score": {
+              "spearman": 0.970571,
+              "kendall_tau_b": 0.884809,
+              "top_15_mae": 0.8,
+              "top_12_overlap": "12/12",
+              "seed_mae": 0.833333,
+              "top_25_mae": 1.24,
+              "top_25_overlap": 23,
+              "top_12_matches": 12,
+              "top_4_matches": 3,
+              "exact_ranks": 8,
+              "missed_top12": [],
+              "extra_top12": []
+            }
+          },
+          "sonnet": {
+            "ranking": [
+              "Georgia",
+              "Utah",
+              "Notre Dame",
+              "Miami",
+              "Texas",
+              "Tennessee",
+              "Alabama",
+              "Wake Forest",
+              "BYU",
+              "Texas Tech",
+              "UCLA",
+              "Indiana",
+              "Oregon",
+              "Iowa",
+              "USC",
+              "Arizona",
+              "Houston",
+              "Louisville",
+              "Oklahoma",
+              "Ole Miss",
+              "Florida",
+              "Boise State",
+              "Ohio State",
+              "Missouri",
+              "Liberty"
+            ],
+            "score": {
+              "spearman": 0.98442,
+              "kendall_tau_b": 0.918198,
+              "top_15_mae": 1.066667,
+              "top_12_overlap": "11/12",
+              "seed_mae": 1.083333,
+              "top_25_mae": 1.16,
+              "top_25_overlap": 23,
+              "top_12_matches": 11,
+              "top_4_matches": 3,
+              "exact_ranks": 5,
+              "missed_top12": [
+                "Oregon"
+              ],
+              "extra_top12": [
+                "Indiana"
+              ]
+            }
+          },
+          "hydrogen": {
+            "ranking": [
+              "Georgia",
+              "Utah",
+              "Notre Dame",
+              "Miami",
+              "Texas",
+              "Tennessee",
+              "Alabama",
+              "Wake Forest",
+              "Texas Tech",
+              "BYU",
+              "UCLA",
+              "Indiana",
+              "Oregon",
+              "Iowa",
+              "USC",
+              "Arizona",
+              "Houston",
+              "Louisville",
+              "Oklahoma",
+              "Ohio State",
+              "Ole Miss",
+              "Florida",
+              "Missouri",
+              "Boise State",
+              "Liberty"
+            ],
+            "score": {
+              "spearman": 0.983651,
+              "kendall_tau_b": 0.91152,
+              "top_15_mae": 1.066667,
+              "top_12_overlap": "11/12",
+              "seed_mae": 1.083333,
+              "top_25_mae": 1.08,
+              "top_25_overlap": 23,
+              "top_12_matches": 11,
+              "top_4_matches": 3,
+              "exact_ranks": 7,
+              "missed_top12": [
+                "Oregon"
+              ],
+              "extra_top12": [
+                "Indiana"
+              ]
+            }
+          }
+        },
+        "revised": {
+          "sol": {
+            "ranking": [
+              "Georgia",
+              "Utah",
+              "Notre Dame",
+              "Miami",
+              "Texas",
+              "Tennessee",
+              "Alabama",
+              "Wake Forest",
+              "UCLA",
+              "Texas Tech",
+              "BYU",
+              "Oregon",
+              "Indiana",
+              "Iowa",
+              "USC",
+              "Ohio State",
+              "Arizona",
+              "Houston",
+              "Oklahoma",
+              "Missouri",
+              "Florida",
+              "Ole Miss",
+              "Louisville",
+              "Boise State",
+              "Liberty"
+            ],
+            "score": {
+              "spearman": 0.970571,
+              "kendall_tau_b": 0.884809,
+              "top_15_mae": 0.8,
+              "top_12_overlap": "12/12",
+              "seed_mae": 0.833333,
+              "top_25_mae": 1.24,
+              "top_25_overlap": 23,
+              "top_12_matches": 12,
+              "top_4_matches": 3,
+              "exact_ranks": 8,
+              "missed_top12": [],
+              "extra_top12": []
+            }
+          },
+          "sonnet": {
+            "ranking": [
+              "Georgia",
+              "Utah",
+              "Notre Dame",
+              "Miami",
+              "Texas",
+              "Tennessee",
+              "Alabama",
+              "Wake Forest",
+              "BYU",
+              "Texas Tech",
+              "UCLA",
+              "Indiana",
+              "Oregon",
+              "Iowa",
+              "USC",
+              "Arizona",
+              "Houston",
+              "Louisville",
+              "Oklahoma",
+              "Ohio State",
+              "Ole Miss",
+              "Florida",
+              "Missouri",
+              "Boise State",
+              "Liberty"
+            ],
+            "score": {
+              "spearman": 0.98442,
+              "kendall_tau_b": 0.918198,
+              "top_15_mae": 1.066667,
+              "top_12_overlap": "11/12",
+              "seed_mae": 1.083333,
+              "top_25_mae": 1.08,
+              "top_25_overlap": 23,
+              "top_12_matches": 11,
+              "top_4_matches": 3,
+              "exact_ranks": 6,
+              "missed_top12": [
+                "Oregon"
+              ],
+              "extra_top12": [
+                "Indiana"
+              ]
+            }
+          },
+          "hydrogen": {
+            "ranking": [
+              "Georgia",
+              "Utah",
+              "Notre Dame",
+              "Miami",
+              "Texas",
+              "Tennessee",
+              "Alabama",
+              "Wake Forest",
+              "Texas Tech",
+              "BYU",
+              "UCLA",
+              "Indiana",
+              "Oregon",
+              "Iowa",
+              "USC",
+              "Arizona",
+              "Houston",
+              "Louisville",
+              "Oklahoma",
+              "Ohio State",
+              "Ole Miss",
+              "Florida",
+              "Missouri",
+              "Boise State",
+              "Liberty"
+            ],
+            "score": {
+              "spearman": 0.983651,
+              "kendall_tau_b": 0.91152,
+              "top_15_mae": 1.066667,
+              "top_12_overlap": "11/12",
+              "seed_mae": 1.083333,
+              "top_25_mae": 1.08,
+              "top_25_overlap": 23,
+              "top_12_matches": 11,
+              "top_4_matches": 3,
+              "exact_ranks": 7,
+              "missed_top12": [
+                "Oregon"
+              ],
+              "extra_top12": [
+                "Indiana"
+              ]
+            }
+          }
+        }
+      }
+    }
+  },
+  "baselines": {
+    "AP poll": {
+      "ranking": [
+        "Georgia",
+        "Utah",
+        "Notre Dame",
+        "Miami",
+        "Texas",
+        "Alabama",
+        "Tennessee",
+        "Wake Forest",
+        "Texas Tech",
+        "UCLA",
+        "BYU",
+        "Indiana",
+        "Iowa",
+        "Oregon",
+        "USC",
+        "Arizona",
+        "Houston",
+        "Louisville",
+        "Oklahoma",
+        "Florida",
+        "Liberty",
+        "Boise State",
+        "Ole Miss",
+        "Missouri",
+        "Ohio State"
+      ],
+      "score": {
+        "spearman": 0.982881,
+        "kendall_tau_b": 0.904843,
+        "top_15_mae": 1.066667,
+        "top_12_overlap": "11/12",
+        "seed_mae": 1.166667,
+        "top_25_mae": 1.16,
+        "top_25_overlap": 23,
+        "top_12_matches": 11,
+        "top_4_matches": 3,
+        "exact_ranks": 8,
+        "missed_top12": [
+          "Oregon"
+        ],
+        "extra_top12": [
+          "Indiana"
+        ]
+      }
+    },
+    "Prior CFP": {
+      "ranking": [
+        "Georgia",
+        "Utah",
+        "Alabama",
+        "UCLA",
+        "Texas",
+        "Notre Dame",
+        "Miami",
+        "Indiana",
+        "Tennessee",
+        "BYU",
+        "Wake Forest",
+        "Texas Tech",
+        "Oregon",
+        "Ohio State",
+        "Iowa",
+        "Kentucky",
+        "Boise State",
+        "USC",
+        "Arizona",
+        "Houston",
+        "South Carolina",
+        "Oklahoma",
+        "Louisville",
+        "Florida",
+        "Ole Miss"
+      ],
+      "score": {
+        "spearman": 0.935335,
+        "kendall_tau_b": 0.834181,
+        "top_15_mae": 2.133333,
+        "top_12_overlap": "11/12",
+        "seed_mae": 1.75,
+        "top_25_mae": 2.64,
+        "top_25_overlap": 22,
+        "top_12_matches": 11,
+        "top_4_matches": 2,
+        "exact_ranks": 4,
+        "missed_top12": [
+          "Oregon"
+        ],
+        "extra_top12": [
+          "Indiana"
+        ]
+      }
+    },
+    "SP+": {
+      "ranking": [
+        "Georgia",
+        "Notre Dame",
+        "Miami",
+        "Ohio State",
+        "Indiana",
+        "Alabama",
+        "Wake Forest",
+        "Texas",
+        "Utah",
+        "Tennessee",
+        "UCLA",
+        "Texas Tech",
+        "Oregon",
+        "BYU",
+        "Iowa",
+        "Louisville",
+        "Liberty",
+        "Arizona",
+        "USC",
+        "Boise State",
+        "New Mexico",
+        "Ole Miss",
+        "Houston",
+        "South Carolina",
+        "North Dakota State"
+      ],
+      "score": {
+        "spearman": 0.769118,
+        "kendall_tau_b": 0.63738,
+        "top_15_mae": 3.133333,
+        "top_12_overlap": "10/12",
+        "seed_mae": 2.666667,
+        "top_25_mae": 3.8,
+        "top_25_overlap": 20,
+        "top_12_matches": 10,
+        "top_4_matches": 2,
+        "exact_ranks": 3,
+        "missed_top12": [
+          "BYU",
+          "Oregon"
+        ],
+        "extra_top12": [
+          "Ohio State",
+          "Indiana"
+        ]
+      }
+    },
+    "FPI": {
+      "ranking": [
+        "Georgia",
+        "Notre Dame",
+        "Texas",
+        "Miami",
+        "Alabama",
+        "Ohio State",
+        "Oregon",
+        "Indiana",
+        "Wake Forest",
+        "Utah",
+        "Tennessee",
+        "Ole Miss",
+        "Texas Tech",
+        "Louisville",
+        "Iowa",
+        "BYU",
+        "Oklahoma",
+        "USC",
+        "Florida",
+        "UCLA",
+        "Missouri",
+        "Arizona",
+        "Houston",
+        "Boise State",
+        "South Carolina"
+      ],
+      "score": {
+        "spearman": 0.705136,
+        "kendall_tau_b": 0.537563,
+        "top_15_mae": 3.733333,
+        "top_12_overlap": "9/12",
+        "seed_mae": 3.75,
+        "top_25_mae": 4.12,
+        "top_25_overlap": 23,
+        "top_12_matches": 9,
+        "top_4_matches": 3,
+        "exact_ranks": 3,
+        "missed_top12": [
+          "UCLA",
+          "BYU",
+          "Texas Tech"
+        ],
+        "extra_top12": [
+          "Ohio State",
+          "Indiana",
+          "Ole Miss"
+        ]
+      }
+    }
+  },
+  "all_model_polls": {
+    "mixed|cfp_off_ap_off|0.3": {
+      "ranking": [
+        "Georgia",
+        "Notre Dame",
+        "Utah",
+        "Texas",
+        "Miami",
+        "Indiana",
+        "Alabama",
+        "Texas Tech",
+        "Tennessee",
+        "Oregon",
+        "BYU",
+        "UCLA",
+        "Wake Forest",
+        "Ohio State",
+        "Iowa",
+        "Boise State",
+        "Louisville",
+        "Ole Miss",
+        "USC",
+        "Arizona",
+        "Oklahoma",
+        "Houston",
+        "Missouri",
+        "Liberty",
+        "New Mexico"
+      ],
+      "score": {
+        "spearman": 0.892225,
+        "kendall_tau_b": 0.726977,
+        "top_15_mae": 2.6,
+        "top_12_overlap": "11/12",
+        "seed_mae": 2.083333,
+        "top_25_mae": 2.92,
+        "top_25_overlap": 22,
+        "top_12_matches": 11,
+        "top_4_matches": 4,
+        "exact_ranks": 2,
+        "missed_top12": [
+          "Wake Forest"
+        ],
+        "extra_top12": [
+          "Indiana"
+        ]
+      }
+    },
+    "mixed|cfp_off_ap_off|0.7": {
+      "ranking": [
+        "Georgia",
+        "Utah",
+        "Notre Dame",
+        "Miami",
+        "Texas",
+        "Indiana",
+        "Texas Tech",
+        "Alabama",
+        "Tennessee",
+        "Oregon",
+        "Wake Forest",
+        "UCLA",
+        "BYU",
+        "Ohio State",
+        "Iowa",
+        "Louisville",
+        "Boise State",
+        "Ole Miss",
+        "Oklahoma",
+        "USC",
+        "Arizona",
+        "Missouri",
+        "Houston",
+        "Liberty",
+        "Florida"
+      ],
+      "score": {
+        "spearman": 0.886709,
+        "kendall_tau_b": 0.724542,
+        "top_15_mae": 2.8,
+        "top_12_overlap": "11/12",
+        "seed_mae": 2.25,
+        "top_25_mae": 3.08,
+        "top_25_overlap": 23,
+        "top_12_matches": 11,
+        "top_4_matches": 3,
+        "exact_ranks": 2,
+        "missed_top12": [
+          "BYU"
+        ],
+        "extra_top12": [
+          "Indiana"
+        ]
+      }
+    },
+    "mixed|cfp_off_ap_on|0.3": {
+      "ranking": [
+        "Georgia",
+        "Utah",
+        "Notre Dame",
+        "Miami",
+        "Texas",
+        "Alabama",
+        "Indiana",
+        "Texas Tech",
+        "Tennessee",
+        "Wake Forest",
+        "UCLA",
+        "Oregon",
+        "BYU",
+        "Iowa",
+        "Louisville",
+        "Arizona",
+        "Oklahoma",
+        "USC",
+        "Ohio State",
+        "Houston",
+        "Boise State",
+        "Ole Miss",
+        "Missouri",
+        "Florida",
+        "Liberty"
+      ],
+      "score": {
+        "spearman": 0.942104,
+        "kendall_tau_b": 0.818031,
+        "top_15_mae": 2.066667,
+        "top_12_overlap": "11/12",
+        "seed_mae": 1.666667,
+        "top_25_mae": 1.84,
+        "top_25_overlap": 23,
+        "top_12_matches": 11,
+        "top_4_matches": 3,
+        "exact_ranks": 8,
+        "missed_top12": [
+          "BYU"
+        ],
+        "extra_top12": [
+          "Indiana"
+        ]
+      }
+    },
+    "mixed|cfp_off_ap_on|0.7": {
+      "ranking": [
+        "Georgia",
+        "Utah",
+        "Notre Dame",
+        "Miami",
+        "Texas",
+        "Alabama",
+        "Texas Tech",
+        "Tennessee",
+        "Indiana",
+        "Wake Forest",
+        "UCLA",
+        "Oregon",
+        "BYU",
+        "Iowa",
+        "USC",
+        "Ohio State",
+        "Louisville",
+        "Oklahoma",
+        "Arizona",
+        "Houston",
+        "Boise State",
+        "Ole Miss",
+        "Florida",
+        "Missouri",
+        "Liberty"
+      ],
+      "score": {
+        "spearman": 0.949798,
+        "kendall_tau_b": 0.831387,
+        "top_15_mae": 1.733333,
+        "top_12_overlap": "11/12",
+        "seed_mae": 1.666667,
+        "top_25_mae": 1.84,
+        "top_25_overlap": 23,
+        "top_12_matches": 11,
+        "top_4_matches": 3,
+        "exact_ranks": 6,
+        "missed_top12": [
+          "BYU"
+        ],
+        "extra_top12": [
+          "Indiana"
+        ]
+      }
+    },
+    "mixed|cfp_on_ap_off|0.3": {
+      "ranking": [
+        "Georgia",
+        "Utah",
+        "Texas",
+        "Miami",
+        "Notre Dame",
+        "Alabama",
+        "Indiana",
+        "Tennessee",
+        "Texas Tech",
+        "UCLA",
+        "Oregon",
+        "Wake Forest",
+        "BYU",
+        "Ohio State",
+        "Iowa",
+        "Boise State",
+        "Oklahoma",
+        "USC",
+        "Louisville",
+        "Ole Miss",
+        "Arizona",
+        "Houston",
+        "Kentucky",
+        "Florida",
+        "Missouri"
+      ],
+      "score": {
+        "spearman": 0.924409,
+        "kendall_tau_b": 0.79132,
+        "top_15_mae": 2.0,
+        "top_12_overlap": "11/12",
+        "seed_mae": 1.5,
+        "top_25_mae": 2.28,
+        "top_25_overlap": 23,
+        "top_12_matches": 11,
+        "top_4_matches": 3,
+        "exact_ranks": 6,
+        "missed_top12": [
+          "BYU"
+        ],
+        "extra_top12": [
+          "Indiana"
+        ]
+      }
+    },
+    "mixed|cfp_on_ap_off|0.7": {
+      "ranking": [
+        "Georgia",
+        "Utah",
+        "Miami",
+        "Notre Dame",
+        "Texas",
+        "Alabama",
+        "Indiana",
+        "Texas Tech",
+        "Tennessee",
+        "Oregon",
+        "UCLA",
+        "Wake Forest",
+        "BYU",
+        "Ohio State",
+        "Iowa",
+        "USC",
+        "Boise State",
+        "Arizona",
+        "Oklahoma",
+        "Louisville",
+        "Houston",
+        "Ole Miss",
+        "Kentucky",
+        "South Carolina",
+        "Florida"
+      ],
+      "score": {
+        "spearman": 0.925327,
+        "kendall_tau_b": 0.79398,
+        "top_15_mae": 2.266667,
+        "top_12_overlap": "11/12",
+        "seed_mae": 2.0,
+        "top_25_mae": 2.4,
+        "top_25_overlap": 22,
+        "top_12_matches": 11,
+        "top_4_matches": 3,
+        "exact_ranks": 5,
+        "missed_top12": [
+          "BYU"
+        ],
+        "extra_top12": [
+          "Indiana"
+        ]
+      }
+    },
+    "mixed|cfp_on_ap_on|0.3": {
+      "ranking": [
+        "Georgia",
+        "Utah",
+        "Notre Dame",
+        "Miami",
+        "Texas",
+        "Alabama",
+        "Tennessee",
+        "Indiana",
+        "UCLA",
+        "Texas Tech",
+        "Oregon",
+        "Wake Forest",
+        "BYU",
+        "Iowa",
+        "Ohio State",
+        "USC",
+        "Louisville",
+        "Arizona",
+        "Oklahoma",
+        "Houston",
+        "Boise State",
+        "Ole Miss",
+        "Missouri",
+        "Florida",
+        "Kentucky"
+      ],
+      "score": {
+        "spearman": 0.943643,
+        "kendall_tau_b": 0.818031,
+        "top_15_mae": 1.666667,
+        "top_12_overlap": "11/12",
+        "seed_mae": 1.416667,
+        "top_25_mae": 1.84,
+        "top_25_overlap": 23,
+        "top_12_matches": 11,
+        "top_4_matches": 3,
+        "exact_ranks": 6,
+        "missed_top12": [
+          "BYU"
+        ],
+        "extra_top12": [
+          "Indiana"
+        ]
+      }
+    },
+    "mixed|cfp_on_ap_on|0.7": {
+      "ranking": [
+        "Georgia",
+        "Utah",
+        "Notre Dame",
+        "Texas",
+        "Miami",
+        "Alabama",
+        "Tennessee",
+        "Indiana",
+        "Texas Tech",
+        "Wake Forest",
+        "Oregon",
+        "UCLA",
+        "BYU",
+        "Iowa",
+        "Ohio State",
+        "USC",
+        "Arizona",
+        "Louisville",
+        "Oklahoma",
+        "Boise State",
+        "Ole Miss",
+        "Houston",
+        "Florida",
+        "Missouri",
+        "Kentucky"
+      ],
+      "score": {
+        "spearman": 0.948259,
+        "kendall_tau_b": 0.831387,
+        "top_15_mae": 1.666667,
+        "top_12_overlap": "11/12",
+        "seed_mae": 1.416667,
+        "top_25_mae": 1.88,
+        "top_25_overlap": 23,
+        "top_12_matches": 11,
+        "top_4_matches": 4,
+        "exact_ranks": 3,
+        "missed_top12": [
+          "BYU"
+        ],
+        "extra_top12": [
+          "Indiana"
+        ]
+      }
+    },
+    "mixed|pundit_research|0.3": {
+      "ranking": [
+        "Georgia",
+        "Utah",
+        "Notre Dame",
+        "Texas",
+        "Miami",
+        "Alabama",
+        "Tennessee",
+        "Wake Forest",
+        "Texas Tech",
+        "UCLA",
+        "Indiana",
+        "BYU",
+        "Oregon",
+        "Iowa",
+        "Arizona",
+        "USC",
+        "Oklahoma",
+        "Louisville",
+        "Houston",
+        "Ole Miss",
+        "Florida",
+        "Boise State",
+        "Ohio State",
+        "Missouri",
+        "Liberty"
+      ],
+      "score": {
+        "spearman": 0.98442,
+        "kendall_tau_b": 0.91152,
+        "top_15_mae": 1.133333,
+        "top_12_overlap": "11/12",
+        "seed_mae": 1.0,
+        "top_25_mae": 1.16,
+        "top_25_overlap": 23,
+        "top_12_matches": 11,
+        "top_4_matches": 4,
+        "exact_ranks": 5,
+        "missed_top12": [
+          "Oregon"
+        ],
+        "extra_top12": [
+          "Indiana"
+        ]
+      }
+    },
+    "mixed|statistical_research|0.3": {
+      "ranking": [
+        "Georgia",
+        "Utah",
+        "Notre Dame",
+        "Miami",
+        "Texas",
+        "Alabama",
+        "Tennessee",
+        "Texas Tech",
+        "Wake Forest",
+        "UCLA",
+        "Indiana",
+        "BYU",
+        "Oregon",
+        "Iowa",
+        "USC",
+        "Louisville",
+        "Arizona",
+        "Oklahoma",
+        "Boise State",
+        "Houston",
+        "Ohio State",
+        "Ole Miss",
+        "Florida",
+        "Missouri",
+        "Liberty"
+      ],
+      "score": {
+        "spearman": 0.975957,
+        "kendall_tau_b": 0.891487,
+        "top_15_mae": 1.333333,
+        "top_12_overlap": "11/12",
+        "seed_mae": 1.333333,
+        "top_25_mae": 1.36,
+        "top_25_overlap": 23,
+        "top_12_matches": 11,
+        "top_4_matches": 3,
+        "exact_ranks": 6,
+        "missed_top12": [
+          "Oregon"
+        ],
+        "extra_top12": [
+          "Indiana"
+        ]
+      }
+    }
+  },
+  "full_evidence_assay": {
+    "full_a": {
+      "ranking": [
+        "Georgia",
+        "Utah",
+        "Notre Dame",
+        "Miami",
+        "Texas",
+        "Alabama",
+        "Tennessee",
+        "UCLA",
+        "Indiana",
+        "Texas Tech",
+        "Oregon",
+        "BYU",
+        "Wake Forest",
+        "Iowa",
+        "USC",
+        "Ohio State",
+        "Louisville",
+        "Oklahoma",
+        "Arizona",
+        "Boise State",
+        "Houston",
+        "Ole Miss",
+        "Florida",
+        "Missouri",
+        "Kentucky"
+      ],
+      "score": {
+        "spearman": 0.952106,
+        "kendall_tau_b": 0.824709,
+        "top_15_mae": 1.6,
+        "top_12_overlap": "11/12",
+        "seed_mae": 1.5,
+        "top_25_mae": 1.8,
+        "top_25_overlap": 23,
+        "top_12_matches": 11,
+        "top_4_matches": 3,
+        "exact_ranks": 5,
+        "missed_top12": [
+          "Wake Forest"
+        ],
+        "extra_top12": [
+          "Indiana"
+        ]
+      }
+    },
+    "full_b": {
+      "ranking": [
+        "Georgia",
+        "Utah",
+        "Notre Dame",
+        "Miami",
+        "Texas",
+        "Alabama",
+        "Tennessee",
+        "Indiana",
+        "UCLA",
+        "Texas Tech",
+        "Oregon",
+        "BYU",
+        "Wake Forest",
+        "Iowa",
+        "USC",
+        "Ohio State",
+        "Louisville",
+        "Oklahoma",
+        "Arizona",
+        "Boise State",
+        "Houston",
+        "Ole Miss",
+        "Missouri",
+        "Florida",
+        "Kentucky"
+      ],
+      "score": {
+        "spearman": 0.945951,
+        "kendall_tau_b": 0.811353,
+        "top_15_mae": 1.6,
+        "top_12_overlap": "11/12",
+        "seed_mae": 1.416667,
+        "top_25_mae": 1.8,
+        "top_25_overlap": 23,
+        "top_12_matches": 11,
+        "top_4_matches": 3,
+        "exact_ranks": 7,
+        "missed_top12": [
+          "Wake Forest"
+        ],
+        "extra_top12": [
+          "Indiana"
+        ]
+      }
+    },
+    "no_polls": {
+      "ranking": [
+        "Georgia",
+        "Utah",
+        "Notre Dame",
+        "Miami",
+        "Texas",
+        "Indiana",
+        "Alabama",
+        "Texas Tech",
+        "Tennessee",
+        "Oregon",
+        "UCLA",
+        "Wake Forest",
+        "BYU",
+        "Ohio State",
+        "Iowa",
+        "Boise State",
+        "Louisville",
+        "USC",
+        "Oklahoma",
+        "Ole Miss",
+        "Arizona",
+        "Houston",
+        "Liberty",
+        "New Mexico",
+        "Missouri"
+      ],
+      "score": {
+        "spearman": 0.901463,
+        "kendall_tau_b": 0.747078,
+        "top_15_mae": 2.533333,
+        "top_12_overlap": "11/12",
+        "seed_mae": 2.083333,
+        "top_25_mae": 2.84,
+        "top_25_overlap": 22,
+        "top_12_matches": 11,
+        "top_4_matches": 3,
+        "exact_ranks": 2,
+        "missed_top12": [
+          "BYU"
+        ],
+        "extra_top12": [
+          "Indiana"
+        ]
+      }
+    },
+    "no_ratings_or_odds": {
+      "ranking": [
+        "Georgia",
+        "Utah",
+        "Notre Dame",
+        "Miami",
+        "Texas",
+        "Alabama",
+        "UCLA",
+        "Texas Tech",
+        "Tennessee",
+        "Indiana",
+        "BYU",
+        "Oregon",
+        "Wake Forest",
+        "Iowa",
+        "USC",
+        "Boise State",
+        "Oklahoma",
+        "Arizona",
+        "Louisville",
+        "Houston",
+        "Ohio State",
+        "Ole Miss",
+        "Florida",
+        "Liberty",
+        "Missouri"
+      ],
+      "score": {
+        "spearman": 0.962877,
+        "kendall_tau_b": 0.864776,
+        "top_15_mae": 1.733333,
+        "top_12_overlap": "11/12",
+        "seed_mae": 1.75,
+        "top_25_mae": 1.52,
+        "top_25_overlap": 23,
+        "top_12_matches": 11,
+        "top_4_matches": 3,
+        "exact_ranks": 9,
+        "missed_top12": [
+          "Wake Forest"
+        ],
+        "extra_top12": [
+          "Indiana"
+        ]
+      }
+    },
+    "full_pooled": {
+      "ranking": [
+        "Georgia",
+        "Utah",
+        "Notre Dame",
+        "Miami",
+        "Texas",
+        "Alabama",
+        "Tennessee",
+        "Indiana",
+        "UCLA",
+        "Texas Tech",
+        "Oregon",
+        "BYU",
+        "Wake Forest",
+        "Iowa",
+        "USC",
+        "Ohio State",
+        "Louisville",
+        "Oklahoma",
+        "Arizona",
+        "Boise State",
+        "Houston",
+        "Ole Miss",
+        "Florida",
+        "Missouri",
+        "Kentucky"
+      ],
+      "score": {
+        "spearman": 0.948259,
+        "kendall_tau_b": 0.818031,
+        "top_15_mae": 1.6,
+        "top_12_overlap": "11/12",
+        "seed_mae": 1.416667,
+        "top_25_mae": 1.8,
+        "top_25_overlap": 23,
+        "top_12_matches": 11,
+        "top_4_matches": 3,
+        "exact_ranks": 6,
+        "missed_top12": [
+          "Wake Forest"
+        ],
+        "extra_top12": [
+          "Indiana"
+        ]
+      }
+    }
+  },
+  "individual_headline_summaries": {
+    "model": {
+      "deepseek": {
+        "ballots": 6,
+        "top_12_matches": 10.833333,
+        "top_15_mae": 2.288889
+      },
+      "gemini": {
+        "ballots": 6,
+        "top_12_matches": 11.166667,
+        "top_15_mae": 1.2
+      },
+      "glm": {
+        "ballots": 9,
+        "top_12_matches": 11,
+        "top_15_mae": 1.311111
+      },
+      "haiku": {
+        "ballots": 6,
+        "top_12_matches": 10.166667,
+        "top_15_mae": 2.466667
+      },
+      "luna": {
+        "ballots": 9,
+        "top_12_matches": 11,
+        "top_15_mae": 2.044445
+      },
+      "minimax": {
+        "ballots": 6,
+        "top_12_matches": 10,
+        "top_15_mae": 2.666667
+      }
+    },
+    "persona": {
+      "ap_anchored": {
+        "ballots": 6,
+        "top_12_matches": 11,
+        "top_15_mae": 1.488889
+      },
+      "big_ten_tilt": {
+        "ballots": 6,
+        "top_12_matches": 10,
+        "top_15_mae": 2.666667
+      },
+      "brand_bias": {
+        "ballots": 3,
+        "top_12_matches": 11,
+        "top_15_mae": 2.111111
+      },
+      "eye_test": {
+        "ballots": 6,
+        "top_12_matches": 10.666667,
+        "top_15_mae": 1.822222
+      },
+      "head_to_head_first": {
+        "ballots": 6,
+        "top_12_matches": 11,
+        "top_15_mae": 1.733333
+      },
+      "metrics_heavy": {
+        "ballots": 6,
+        "top_12_matches": 10.666667,
+        "top_15_mae": 2.277778
+      },
+      "performatively_unbiased": {
+        "ballots": 3,
+        "top_12_matches": 11,
+        "top_15_mae": 1.422222
+      },
+      "sec_tilt": {
+        "ballots": 6,
+        "top_12_matches": 10.833333,
+        "top_15_mae": 1.9
+      }
+    }
+  },
+  "individual_ballots": [
+    {
+      "group": "mixed|cfp_off_ap_off|0.3",
+      "agent_id": "M01",
+      "model": "luna",
+      "persona": "metrics_heavy",
+      "score": {
+        "spearman": 0.851639,
+        "kendall_tau_b": 0.686904,
+        "top_15_mae": 2.933333,
+        "top_12_overlap": "11/12",
+        "seed_mae": 2.833333,
+        "top_25_mae": 3.32,
+        "top_25_overlap": 21,
+        "top_12_matches": 11,
+        "top_4_matches": 3,
+        "exact_ranks": 2,
+        "missed_top12": [
+          "UCLA"
+        ],
+        "extra_top12": [
+          "Indiana"
+        ]
+      }
+    },
+    {
+      "group": "mixed|cfp_off_ap_off|0.3",
+      "agent_id": "M02",
+      "model": "haiku",
+      "persona": "metrics_heavy",
+      "score": {
+        "spearman": 0.729096,
+        "kendall_tau_b": 0.585888,
+        "top_15_mae": 3.333333,
+        "top_12_overlap": "10/12",
+        "seed_mae": 2.583333,
+        "top_25_mae": 4.08,
+        "top_25_overlap": 21,
+        "top_12_matches": 10,
+        "top_4_matches": 3,
+        "exact_ranks": 2,
+        "missed_top12": [
+          "Wake Forest",
+          "BYU"
+        ],
+        "extra_top12": [
+          "Ohio State",
+          "Indiana"
+        ]
+      }
+    },
+    {
+      "group": "mixed|cfp_off_ap_off|0.3",
+      "agent_id": "M03",
+      "model": "gemini",
+      "persona": "head_to_head_first",
+      "score": {
+        "spearman": 0.914838,
+        "kendall_tau_b": 0.760982,
+        "top_15_mae": 2.133333,
+        "top_12_overlap": "11/12",
+        "seed_mae": 2.416667,
+        "top_25_mae": 2.72,
+        "top_25_overlap": 21,
+        "top_12_matches": 11,
+        "top_4_matches": 3,
+        "exact_ranks": 2,
+        "missed_top12": [
+          "Oregon"
+        ],
+        "extra_top12": [
+          "Indiana"
+        ]
+      }
+    },
+    {
+      "group": "mixed|cfp_off_ap_off|0.3",
+      "agent_id": "M04",
+      "model": "deepseek",
+      "persona": "sec_tilt",
+      "score": {
+        "spearman": 0.878368,
+        "kendall_tau_b": 0.726977,
+        "top_15_mae": 2.8,
+        "top_12_overlap": "10/12",
+        "seed_mae": 2.666667,
+        "top_25_mae": 2.84,
+        "top_25_overlap": 22,
+        "top_12_matches": 10,
+        "top_4_matches": 3,
+        "exact_ranks": 3,
+        "missed_top12": [
+          "Wake Forest",
+          "Oregon"
+        ],
+        "extra_top12": [
+          "Indiana",
+          "Ole Miss"
+        ]
+      }
+    },
+    {
+      "group": "mixed|cfp_off_ap_off|0.3",
+      "agent_id": "M05",
+      "model": "glm",
+      "persona": "sec_tilt",
+      "score": {
+        "spearman": 0.860662,
+        "kendall_tau_b": 0.673375,
+        "top_15_mae": 2.733333,
+        "top_12_overlap": "11/12",
+        "seed_mae": 2.75,
+        "top_25_mae": 3.32,
+        "top_25_overlap": 22,
+        "top_12_matches": 11,
+        "top_4_matches": 3,
+        "exact_ranks": 3,
+        "missed_top12": [
+          "UCLA"
+        ],
+        "extra_top12": [
+          "Indiana"
+        ]
+      }
+    },
+    {
+      "group": "mixed|cfp_off_ap_off|0.3",
+      "agent_id": "M06",
+      "model": "minimax",
+      "persona": "big_ten_tilt",
+      "score": {
+        "spearman": 0.791887,
+        "kendall_tau_b": 0.619007,
+        "top_15_mae": 3.666667,
+        "top_12_overlap": "10/12",
+        "seed_mae": 3.0,
+        "top_25_mae": 3.96,
+        "top_25_overlap": 19,
+        "top_12_matches": 10,
+        "top_4_matches": 3,
+        "exact_ranks": 2,
+        "missed_top12": [
+          "Wake Forest",
+          "BYU"
+        ],
+        "extra_top12": [
+          "Indiana",
+          "Ohio State"
+        ]
+      }
+    },
+    {
+      "group": "mixed|cfp_off_ap_off|0.3",
+      "agent_id": "M07",
+      "model": "minimax",
+      "persona": "big_ten_tilt",
+      "score": {
+        "spearman": 0.786759,
+        "kendall_tau_b": 0.599673,
+        "top_15_mae": 3.6,
+        "top_12_overlap": "10/12",
+        "seed_mae": 3.416667,
+        "top_25_mae": 3.88,
+        "top_25_overlap": 22,
+        "top_12_matches": 10,
+        "top_4_matches": 3,
+        "exact_ranks": 2,
+        "missed_top12": [
+          "Wake Forest",
+          "BYU"
+        ],
+        "extra_top12": [
+          "Indiana",
+          "Ohio State"
+        ]
+      }
+    },
+    {
+      "group": "mixed|cfp_off_ap_off|0.3",
+      "agent_id": "M08",
+      "model": "glm",
+      "persona": "performatively_unbiased",
+      "score": {
+        "spearman": 0.920233,
+        "kendall_tau_b": 0.77445,
+        "top_15_mae": 2.4,
+        "top_12_overlap": "10/12",
+        "seed_mae": 2.416667,
+        "top_25_mae": 2.72,
+        "top_25_overlap": 21,
+        "top_12_matches": 10,
+        "top_4_matches": 3,
+        "exact_ranks": 3,
+        "missed_top12": [
+          "UCLA",
+          "Oregon"
+        ],
+        "extra_top12": [
+          "Indiana",
+          "Boise State"
+        ]
+      }
+    },
+    {
+      "group": "mixed|cfp_off_ap_off|0.3",
+      "agent_id": "M09",
+      "model": "deepseek",
+      "persona": "head_to_head_first",
+      "score": {
+        "spearman": 0.729735,
+        "kendall_tau_b": 0.562793,
+        "top_15_mae": 3.933333,
+        "top_12_overlap": "9/12",
+        "seed_mae": 3.666667,
+        "top_25_mae": 4.28,
+        "top_25_overlap": 20,
+        "top_12_matches": 9,
+        "top_4_matches": 3,
+        "exact_ranks": 3,
+        "missed_top12": [
+          "Wake Forest",
+          "UCLA",
+          "Oregon"
+        ],
+        "extra_top12": [
+          "Ole Miss",
+          "Oklahoma",
+          "Indiana"
+        ]
+      }
+    },
+    {
+      "group": "mixed|cfp_off_ap_off|0.3",
+      "agent_id": "M10",
+      "model": "gemini",
+      "persona": "eye_test",
+      "score": {
+        "spearman": 0.93873,
+        "kendall_tau_b": 0.814856,
+        "top_15_mae": 1.866667,
+        "top_12_overlap": "11/12",
+        "seed_mae": 1.666667,
+        "top_25_mae": 2.12,
+        "top_25_overlap": 21,
+        "top_12_matches": 11,
+        "top_4_matches": 3,
+        "exact_ranks": 6,
+        "missed_top12": [
+          "Oregon"
+        ],
+        "extra_top12": [
+          "Indiana"
+        ]
+      }
+    },
+    {
+      "group": "mixed|cfp_off_ap_off|0.3",
+      "agent_id": "M11",
+      "model": "haiku",
+      "persona": "eye_test",
+      "score": {
+        "spearman": 0.688248,
+        "kendall_tau_b": 0.532014,
+        "top_15_mae": 4.066667,
+        "top_12_overlap": "10/12",
+        "seed_mae": 3.5,
+        "top_25_mae": 4.44,
+        "top_25_overlap": 21,
+        "top_12_matches": 10,
+        "top_4_matches": 3,
+        "exact_ranks": 4,
+        "missed_top12": [
+          "Wake Forest",
+          "BYU"
+        ],
+        "extra_top12": [
+          "Ohio State",
+          "Indiana"
+        ]
+      }
+    },
+    {
+      "group": "mixed|cfp_off_ap_off|0.3",
+      "agent_id": "M12",
+      "model": "luna",
+      "persona": "ap_anchored",
+      "score": {
+        "spearman": 0.873749,
+        "kendall_tau_b": 0.686776,
+        "top_15_mae": 3.133333,
+        "top_12_overlap": "11/12",
+        "seed_mae": 2.666667,
+        "top_25_mae": 3.12,
+        "top_25_overlap": 22,
+        "top_12_matches": 11,
+        "top_4_matches": 3,
+        "exact_ranks": 3,
+        "missed_top12": [
+          "UCLA"
+        ],
+        "extra_top12": [
+          "Indiana"
+        ]
+      }
+    },
+    {
+      "group": "mixed|cfp_off_ap_off|0.3",
+      "agent_id": "M13",
+      "model": "glm",
+      "persona": "ap_anchored",
+      "score": {
+        "spearman": 0.916859,
+        "kendall_tau_b": 0.767179,
+        "top_15_mae": 2.533333,
+        "top_12_overlap": "9/12",
+        "seed_mae": 2.583333,
+        "top_25_mae": 2.44,
+        "top_25_overlap": 22,
+        "top_12_matches": 9,
+        "top_4_matches": 3,
+        "exact_ranks": 5,
+        "missed_top12": [
+          "Tennessee",
+          "UCLA",
+          "Oregon"
+        ],
+        "extra_top12": [
+          "Indiana",
+          "Iowa",
+          "Boise State"
+        ]
+      }
+    },
+    {
+      "group": "mixed|cfp_off_ap_off|0.7",
+      "agent_id": "M01",
+      "model": "luna",
+      "persona": "metrics_heavy",
+      "score": {
+        "spearman": 0.866416,
+        "kendall_tau_b": 0.705186,
+        "top_15_mae": 3.333333,
+        "top_12_overlap": "11/12",
+        "seed_mae": 2.333333,
+        "top_25_mae": 3.32,
+        "top_25_overlap": 20,
+        "top_12_matches": 11,
+        "top_4_matches": 3,
+        "exact_ranks": 3,
+        "missed_top12": [
+          "BYU"
+        ],
+        "extra_top12": [
+          "Indiana"
+        ]
+      }
+    },
+    {
+      "group": "mixed|cfp_off_ap_off|0.7",
+      "agent_id": "M02",
+      "model": "haiku",
+      "persona": "metrics_heavy",
+      "score": {
+        "spearman": 0.606182,
+        "kendall_tau_b": 0.488206,
+        "top_15_mae": 3.6,
+        "top_12_overlap": "9/12",
+        "seed_mae": 3.083333,
+        "top_25_mae": 4.96,
+        "top_25_overlap": 20,
+        "top_12_matches": 9,
+        "top_4_matches": 3,
+        "exact_ranks": 2,
+        "missed_top12": [
+          "Wake Forest",
+          "UCLA",
+          "BYU"
+        ],
+        "extra_top12": [
+          "Ohio State",
+          "Ole Miss",
+          "Indiana"
+        ]
+      }
+    },
+    {
+      "group": "mixed|cfp_off_ap_off|0.7",
+      "agent_id": "M03",
+      "model": "gemini",
+      "persona": "head_to_head_first",
+      "score": {
+        "spearman": 0.88517,
+        "kendall_tau_b": 0.73122,
+        "top_15_mae": 2.666667,
+        "top_12_overlap": "11/12",
+        "seed_mae": 2.75,
+        "top_25_mae": 2.76,
+        "top_25_overlap": 23,
+        "top_12_matches": 11,
+        "top_4_matches": 3,
+        "exact_ranks": 6,
+        "missed_top12": [
+          "Oregon"
+        ],
+        "extra_top12": [
+          "Indiana"
+        ]
+      }
+    },
+    {
+      "group": "mixed|cfp_off_ap_off|0.7",
+      "agent_id": "M04",
+      "model": "deepseek",
+      "persona": "sec_tilt",
+      "score": {
+        "spearman": 0.772133,
+        "kendall_tau_b": 0.599673,
+        "top_15_mae": 3.066667,
+        "top_12_overlap": "9/12",
+        "seed_mae": 2.5,
+        "top_25_mae": 4.04,
+        "top_25_overlap": 22,
+        "top_12_matches": 9,
+        "top_4_matches": 3,
+        "exact_ranks": 2,
+        "missed_top12": [
+          "Wake Forest",
+          "BYU",
+          "Oregon"
+        ],
+        "extra_top12": [
+          "Ole Miss",
+          "Oklahoma",
+          "Indiana"
+        ]
+      }
+    },
+    {
+      "group": "mixed|cfp_off_ap_off|0.7",
+      "agent_id": "M05",
+      "model": "glm",
+      "persona": "sec_tilt",
+      "score": {
+        "spearman": 0.943803,
+        "kendall_tau_b": 0.80738,
+        "top_15_mae": 2.066667,
+        "top_12_overlap": "10/12",
+        "seed_mae": 1.916667,
+        "top_25_mae": 2.08,
+        "top_25_overlap": 22,
+        "top_12_matches": 10,
+        "top_4_matches": 3,
+        "exact_ranks": 7,
+        "missed_top12": [
+          "UCLA",
+          "Oregon"
+        ],
+        "extra_top12": [
+          "Indiana",
+          "Iowa"
+        ]
+      }
+    },
+    {
+      "group": "mixed|cfp_off_ap_off|0.7",
+      "agent_id": "M06",
+      "model": "minimax",
+      "persona": "big_ten_tilt",
+      "score": {
+        "spearman": 0.831314,
+        "kendall_tau_b": 0.644408,
+        "top_15_mae": 3.8,
+        "top_12_overlap": "9/12",
+        "seed_mae": 3.416667,
+        "top_25_mae": 3.68,
+        "top_25_overlap": 23,
+        "top_12_matches": 9,
+        "top_4_matches": 3,
+        "exact_ranks": 1,
+        "missed_top12": [
+          "Alabama",
+          "Wake Forest",
+          "BYU"
+        ],
+        "extra_top12": [
+          "Indiana",
+          "Iowa",
+          "Ohio State"
+        ]
+      }
+    },
+    {
+      "group": "mixed|cfp_off_ap_off|0.7",
+      "agent_id": "M07",
+      "model": "minimax",
+      "persona": "big_ten_tilt",
+      "score": {
+        "spearman": 0.749038,
+        "kendall_tau_b": 0.633174,
+        "top_15_mae": 3.333333,
+        "top_12_overlap": "9/12",
+        "seed_mae": 3.166667,
+        "top_25_mae": 3.56,
+        "top_25_overlap": 22,
+        "top_12_matches": 9,
+        "top_4_matches": 3,
+        "exact_ranks": 6,
+        "missed_top12": [
+          "Wake Forest",
+          "BYU",
+          "Texas Tech"
+        ],
+        "extra_top12": [
+          "Ohio State",
+          "Indiana",
+          "Iowa"
+        ]
+      }
+    },
+    {
+      "group": "mixed|cfp_off_ap_off|0.7",
+      "agent_id": "M08",
+      "model": "glm",
+      "persona": "performatively_unbiased",
+      "score": {
+        "spearman": 0.863742,
+        "kendall_tau_b": 0.680076,
+        "top_15_mae": 3.0,
+        "top_12_overlap": "11/12",
+        "seed_mae": 2.583333,
+        "top_25_mae": 3.32,
+        "top_25_overlap": 22,
+        "top_12_matches": 11,
+        "top_4_matches": 3,
+        "exact_ranks": 5,
+        "missed_top12": [
+          "Oregon"
+        ],
+        "extra_top12": [
+          "Indiana"
+        ]
+      }
+    },
+    {
+      "group": "mixed|cfp_off_ap_off|0.7",
+      "agent_id": "M09",
+      "model": "deepseek",
+      "persona": "head_to_head_first",
+      "score": {
+        "spearman": 0.778384,
+        "kendall_tau_b": 0.596696,
+        "top_15_mae": 3.866667,
+        "top_12_overlap": "10/12",
+        "seed_mae": 3.5,
+        "top_25_mae": 3.84,
+        "top_25_overlap": 20,
+        "top_12_matches": 10,
+        "top_4_matches": 2,
+        "exact_ranks": 2,
+        "missed_top12": [
+          "Tennessee",
+          "Alabama"
+        ],
+        "extra_top12": [
+          "Indiana",
+          "Ole Miss"
+        ]
+      }
+    },
+    {
+      "group": "mixed|cfp_off_ap_off|0.7",
+      "agent_id": "M10",
+      "model": "gemini",
+      "persona": "eye_test",
+      "score": {
+        "spearman": 0.932102,
+        "kendall_tau_b": 0.804676,
+        "top_15_mae": 1.6,
+        "top_12_overlap": "11/12",
+        "seed_mae": 1.416667,
+        "top_25_mae": 1.8,
+        "top_25_overlap": 23,
+        "top_12_matches": 11,
+        "top_4_matches": 4,
+        "exact_ranks": 9,
+        "missed_top12": [
+          "Oregon"
+        ],
+        "extra_top12": [
+          "Indiana"
+        ]
+      }
+    },
+    {
+      "group": "mixed|cfp_off_ap_off|0.7",
+      "agent_id": "M11",
+      "model": "haiku",
+      "persona": "eye_test",
+      "score": {
+        "spearman": 0.727483,
+        "kendall_tau_b": 0.586272,
+        "top_15_mae": 3.933333,
+        "top_12_overlap": "10/12",
+        "seed_mae": 3.333333,
+        "top_25_mae": 3.76,
+        "top_25_overlap": 22,
+        "top_12_matches": 10,
+        "top_4_matches": 2,
+        "exact_ranks": 6,
+        "missed_top12": [
+          "Wake Forest",
+          "BYU"
+        ],
+        "extra_top12": [
+          "Ohio State",
+          "Indiana"
+        ]
+      }
+    },
+    {
+      "group": "mixed|cfp_off_ap_off|0.7",
+      "agent_id": "M12",
+      "model": "luna",
+      "persona": "ap_anchored",
+      "score": {
+        "spearman": 0.871293,
+        "kendall_tau_b": 0.693638,
+        "top_15_mae": 2.933333,
+        "top_12_overlap": "11/12",
+        "seed_mae": 2.416667,
+        "top_25_mae": 3.28,
+        "top_25_overlap": 21,
+        "top_12_matches": 11,
+        "top_4_matches": 3,
+        "exact_ranks": 0,
+        "missed_top12": [
+          "BYU"
+        ],
+        "extra_top12": [
+          "Indiana"
+        ]
+      }
+    },
+    {
+      "group": "mixed|cfp_off_ap_off|0.7",
+      "agent_id": "M13",
+      "model": "glm",
+      "persona": "ap_anchored",
+      "score": {
+        "spearman": 0.828903,
+        "kendall_tau_b": 0.666701,
+        "top_15_mae": 2.733333,
+        "top_12_overlap": "10/12",
+        "seed_mae": 3.0,
+        "top_25_mae": 3.44,
+        "top_25_overlap": 21,
+        "top_12_matches": 10,
+        "top_4_matches": 3,
+        "exact_ranks": 1,
+        "missed_top12": [
+          "UCLA",
+          "Oregon"
+        ],
+        "extra_top12": [
+          "Ohio State",
+          "Indiana"
+        ]
+      }
+    },
+    {
+      "group": "mixed|cfp_off_ap_off|0.7",
+      "agent_id": "M14",
+      "model": "luna",
+      "persona": "brand_bias",
+      "score": {
+        "spearman": 0.851744,
+        "kendall_tau_b": 0.664502,
+        "top_15_mae": 3.733333,
+        "top_12_overlap": "11/12",
+        "seed_mae": 3.083333,
+        "top_25_mae": 3.64,
+        "top_25_overlap": 20,
+        "top_12_matches": 11,
+        "top_4_matches": 3,
+        "exact_ranks": 0,
+        "missed_top12": [
+          "Alabama"
+        ],
+        "extra_top12": [
+          "Indiana"
+        ]
+      }
+    },
+    {
+      "group": "mixed|cfp_off_ap_on|0.3",
+      "agent_id": "M01",
+      "model": "luna",
+      "persona": "metrics_heavy",
+      "score": {
+        "spearman": 0.864741,
+        "kendall_tau_b": 0.680169,
+        "top_15_mae": 3.266667,
+        "top_12_overlap": "11/12",
+        "seed_mae": 2.416667,
+        "top_25_mae": 3.36,
+        "top_25_overlap": 21,
+        "top_12_matches": 11,
+        "top_4_matches": 3,
+        "exact_ranks": 2,
+        "missed_top12": [
+          "BYU"
+        ],
+        "extra_top12": [
+          "Indiana"
+        ]
+      }
+    },
+    {
+      "group": "mixed|cfp_off_ap_on|0.3",
+      "agent_id": "M02",
+      "model": "haiku",
+      "persona": "metrics_heavy",
+      "score": {
+        "spearman": 0.87286,
+        "kendall_tau_b": 0.724542,
+        "top_15_mae": 2.866667,
+        "top_12_overlap": "9/12",
+        "seed_mae": 2.25,
+        "top_25_mae": 2.68,
+        "top_25_overlap": 23,
+        "top_12_matches": 9,
+        "top_4_matches": 3,
+        "exact_ranks": 4,
+        "missed_top12": [
+          "UCLA",
+          "BYU",
+          "Oregon"
+        ],
+        "extra_top12": [
+          "Ohio State",
+          "Indiana",
+          "Iowa"
+        ]
+      }
+    },
+    {
+      "group": "mixed|cfp_off_ap_on|0.3",
+      "agent_id": "M03",
+      "model": "gemini",
+      "persona": "head_to_head_first",
+      "score": {
+        "spearman": 0.982112,
+        "kendall_tau_b": 0.898165,
+        "top_15_mae": 1.2,
+        "top_12_overlap": "11/12",
+        "seed_mae": 1.333333,
+        "top_25_mae": 1.24,
+        "top_25_overlap": 23,
+        "top_12_matches": 11,
+        "top_4_matches": 3,
+        "exact_ranks": 6,
+        "missed_top12": [
+          "Oregon"
+        ],
+        "extra_top12": [
+          "Indiana"
+        ]
+      }
+    },
+    {
+      "group": "mixed|cfp_off_ap_on|0.3",
+      "agent_id": "M04",
+      "model": "deepseek",
+      "persona": "sec_tilt",
+      "score": {
+        "spearman": 0.874375,
+        "kendall_tau_b": 0.747513,
+        "top_15_mae": 2.466667,
+        "top_12_overlap": "10/12",
+        "seed_mae": 1.583333,
+        "top_25_mae": 2.56,
+        "top_25_overlap": 21,
+        "top_12_matches": 10,
+        "top_4_matches": 4,
+        "exact_ranks": 6,
+        "missed_top12": [
+          "Wake Forest",
+          "Oregon"
+        ],
+        "extra_top12": [
+          "Indiana",
+          "Ole Miss"
+        ]
+      }
+    },
+    {
+      "group": "mixed|cfp_off_ap_on|0.3",
+      "agent_id": "M05",
+      "model": "glm",
+      "persona": "sec_tilt",
+      "score": {
+        "spearman": 0.932256,
+        "kendall_tau_b": 0.79398,
+        "top_15_mae": 2.133333,
+        "top_12_overlap": "11/12",
+        "seed_mae": 2.333333,
+        "top_25_mae": 2.24,
+        "top_25_overlap": 22,
+        "top_12_matches": 11,
+        "top_4_matches": 2,
+        "exact_ranks": 4,
+        "missed_top12": [
+          "Oregon"
+        ],
+        "extra_top12": [
+          "Indiana"
+        ]
+      }
+    },
+    {
+      "group": "mixed|cfp_off_ap_on|0.3",
+      "agent_id": "M06",
+      "model": "minimax",
+      "persona": "big_ten_tilt",
+      "score": {
+        "spearman": 0.820631,
+        "kendall_tau_b": 0.633174,
+        "top_15_mae": 3.6,
+        "top_12_overlap": "10/12",
+        "seed_mae": 3.25,
+        "top_25_mae": 3.72,
+        "top_25_overlap": 22,
+        "top_12_matches": 10,
+        "top_4_matches": 3,
+        "exact_ranks": 2,
+        "missed_top12": [
+          "Alabama",
+          "BYU"
+        ],
+        "extra_top12": [
+          "Indiana",
+          "Ohio State"
+        ]
+      }
+    },
+    {
+      "group": "mixed|cfp_off_ap_on|0.3",
+      "agent_id": "M07",
+      "model": "minimax",
+      "persona": "big_ten_tilt",
+      "score": {
+        "spearman": 0.767514,
+        "kendall_tau_b": 0.592972,
+        "top_15_mae": 3.4,
+        "top_12_overlap": "9/12",
+        "seed_mae": 3.083333,
+        "top_25_mae": 3.72,
+        "top_25_overlap": 22,
+        "top_12_matches": 9,
+        "top_4_matches": 4,
+        "exact_ranks": 2,
+        "missed_top12": [
+          "Tennessee",
+          "Alabama",
+          "BYU"
+        ],
+        "extra_top12": [
+          "Indiana",
+          "Ohio State",
+          "Iowa"
+        ]
+      }
+    },
+    {
+      "group": "mixed|cfp_off_ap_on|0.3",
+      "agent_id": "M08",
+      "model": "glm",
+      "persona": "performatively_unbiased",
+      "score": {
+        "spearman": 0.95689,
+        "kendall_tau_b": 0.834181,
+        "top_15_mae": 1.6,
+        "top_12_overlap": "11/12",
+        "seed_mae": 1.416667,
+        "top_25_mae": 1.76,
+        "top_25_overlap": 22,
+        "top_12_matches": 11,
+        "top_4_matches": 3,
+        "exact_ranks": 6,
+        "missed_top12": [
+          "Oregon"
+        ],
+        "extra_top12": [
+          "Indiana"
+        ]
+      }
+    },
+    {
+      "group": "mixed|cfp_off_ap_on|0.3",
+      "agent_id": "M09",
+      "model": "deepseek",
+      "persona": "head_to_head_first",
+      "score": {
+        "spearman": 0.829674,
+        "kendall_tau_b": 0.612826,
+        "top_15_mae": 3.866667,
+        "top_12_overlap": "11/12",
+        "seed_mae": 2.833333,
+        "top_25_mae": 3.36,
+        "top_25_overlap": 21,
+        "top_12_matches": 11,
+        "top_4_matches": 3,
+        "exact_ranks": 3,
+        "missed_top12": [
+          "Tennessee"
+        ],
+        "extra_top12": [
+          "Indiana"
+        ]
+      }
+    },
+    {
+      "group": "mixed|cfp_off_ap_on|0.3",
+      "agent_id": "M10",
+      "model": "gemini",
+      "persona": "eye_test",
+      "score": {
+        "spearman": 0.980573,
+        "kendall_tau_b": 0.898165,
+        "top_15_mae": 1.2,
+        "top_12_overlap": "11/12",
+        "seed_mae": 1.333333,
+        "top_25_mae": 1.24,
+        "top_25_overlap": 23,
+        "top_12_matches": 11,
+        "top_4_matches": 3,
+        "exact_ranks": 7,
+        "missed_top12": [
+          "Oregon"
+        ],
+        "extra_top12": [
+          "Indiana"
+        ]
+      }
+    },
+    {
+      "group": "mixed|cfp_off_ap_on|0.3",
+      "agent_id": "M11",
+      "model": "haiku",
+      "persona": "eye_test",
+      "score": {
+        "spearman": 0.839308,
+        "kendall_tau_b": 0.707107,
+        "top_15_mae": 3.0,
+        "top_12_overlap": "9/12",
+        "seed_mae": 2.166667,
+        "top_25_mae": 3.16,
+        "top_25_overlap": 21,
+        "top_12_matches": 9,
+        "top_4_matches": 3,
+        "exact_ranks": 5,
+        "missed_top12": [
+          "UCLA",
+          "Texas Tech",
+          "Oregon"
+        ],
+        "extra_top12": [
+          "Ohio State",
+          "Indiana",
+          "Boise State"
+        ]
+      }
+    },
+    {
+      "group": "mixed|cfp_off_ap_on|0.3",
+      "agent_id": "M12",
+      "model": "luna",
+      "persona": "ap_anchored",
+      "score": {
+        "spearman": 0.920562,
+        "kendall_tau_b": 0.784642,
+        "top_15_mae": 2.466667,
+        "top_12_overlap": "11/12",
+        "seed_mae": 2.333333,
+        "top_25_mae": 2.28,
+        "top_25_overlap": 23,
+        "top_12_matches": 11,
+        "top_4_matches": 3,
+        "exact_ranks": 4,
+        "missed_top12": [
+          "BYU"
+        ],
+        "extra_top12": [
+          "Indiana"
+        ]
+      }
+    },
+    {
+      "group": "mixed|cfp_off_ap_on|0.3",
+      "agent_id": "M13",
+      "model": "glm",
+      "persona": "ap_anchored",
+      "score": {
+        "spearman": 0.972287,
+        "kendall_tau_b": 0.867683,
+        "top_15_mae": 1.066667,
+        "top_12_overlap": "11/12",
+        "seed_mae": 1.166667,
+        "top_25_mae": 1.52,
+        "top_25_overlap": 22,
+        "top_12_matches": 11,
+        "top_4_matches": 3,
+        "exact_ranks": 8,
+        "missed_top12": [
+          "Oregon"
+        ],
+        "extra_top12": [
+          "Indiana"
+        ]
+      }
+    },
+    {
+      "group": "mixed|cfp_off_ap_on|0.3",
+      "agent_id": "M14",
+      "model": "luna",
+      "persona": "brand_bias",
+      "score": {
+        "spearman": 0.913637,
+        "kendall_tau_b": 0.777964,
+        "top_15_mae": 2.733333,
+        "top_12_overlap": "11/12",
+        "seed_mae": 2.666667,
+        "top_25_mae": 2.52,
+        "top_25_overlap": 23,
+        "top_12_matches": 11,
+        "top_4_matches": 3,
+        "exact_ranks": 4,
+        "missed_top12": [
+          "BYU"
+        ],
+        "extra_top12": [
+          "Indiana"
+        ]
+      }
+    },
+    {
+      "group": "mixed|cfp_off_ap_on|0.7",
+      "agent_id": "M02",
+      "model": "haiku",
+      "persona": "metrics_heavy",
+      "score": {
+        "spearman": 0.834391,
+        "kendall_tau_b": 0.73122,
+        "top_15_mae": 2.266667,
+        "top_12_overlap": "10/12",
+        "seed_mae": 1.583333,
+        "top_25_mae": 2.68,
+        "top_25_overlap": 23,
+        "top_12_matches": 10,
+        "top_4_matches": 3,
+        "exact_ranks": 5,
+        "missed_top12": [
+          "UCLA",
+          "Oregon"
+        ],
+        "extra_top12": [
+          "Ohio State",
+          "Indiana"
+        ]
+      }
+    },
+    {
+      "group": "mixed|cfp_off_ap_on|0.7",
+      "agent_id": "M03",
+      "model": "gemini",
+      "persona": "head_to_head_first",
+      "score": {
+        "spearman": 0.949192,
+        "kendall_tau_b": 0.840882,
+        "top_15_mae": 2.266667,
+        "top_12_overlap": "11/12",
+        "seed_mae": 2.666667,
+        "top_25_mae": 1.92,
+        "top_25_overlap": 22,
+        "top_12_matches": 11,
+        "top_4_matches": 3,
+        "exact_ranks": 5,
+        "missed_top12": [
+          "Oregon"
+        ],
+        "extra_top12": [
+          "Indiana"
+        ]
+      }
+    },
+    {
+      "group": "mixed|cfp_off_ap_on|0.7",
+      "agent_id": "M04",
+      "model": "deepseek",
+      "persona": "sec_tilt",
+      "score": {
+        "spearman": 0.910701,
+        "kendall_tau_b": 0.753778,
+        "top_15_mae": 1.866667,
+        "top_12_overlap": "11/12",
+        "seed_mae": 1.583333,
+        "top_25_mae": 2.48,
+        "top_25_overlap": 22,
+        "top_12_matches": 11,
+        "top_4_matches": 3,
+        "exact_ranks": 4,
+        "missed_top12": [
+          "Oregon"
+        ],
+        "extra_top12": [
+          "Indiana"
+        ]
+      }
+    },
+    {
+      "group": "mixed|cfp_off_ap_on|0.7",
+      "agent_id": "M05",
+      "model": "glm",
+      "persona": "sec_tilt",
+      "score": {
+        "spearman": 0.955184,
+        "kendall_tau_b": 0.831387,
+        "top_15_mae": 1.333333,
+        "top_12_overlap": "11/12",
+        "seed_mae": 1.416667,
+        "top_25_mae": 1.72,
+        "top_25_overlap": 23,
+        "top_12_matches": 11,
+        "top_4_matches": 3,
+        "exact_ranks": 8,
+        "missed_top12": [
+          "Oregon"
+        ],
+        "extra_top12": [
+          "Indiana"
+        ]
+      }
+    },
+    {
+      "group": "mixed|cfp_off_ap_on|0.7",
+      "agent_id": "M06",
+      "model": "minimax",
+      "persona": "big_ten_tilt",
+      "score": {
+        "spearman": 0.752129,
+        "kendall_tau_b": 0.569573,
+        "top_15_mae": 3.933333,
+        "top_12_overlap": "8/12",
+        "seed_mae": 3.583333,
+        "top_25_mae": 4.28,
+        "top_25_overlap": 20,
+        "top_12_matches": 8,
+        "top_4_matches": 3,
+        "exact_ranks": 2,
+        "missed_top12": [
+          "Tennessee",
+          "Wake Forest",
+          "BYU",
+          "Texas Tech"
+        ],
+        "extra_top12": [
+          "Indiana",
+          "Ohio State",
+          "Iowa",
+          "USC"
+        ]
+      }
+    },
+    {
+      "group": "mixed|cfp_off_ap_on|0.7",
+      "agent_id": "M07",
+      "model": "minimax",
+      "persona": "big_ten_tilt",
+      "score": {
+        "spearman": 0.787459,
+        "kendall_tau_b": 0.631053,
+        "top_15_mae": 2.733333,
+        "top_12_overlap": "10/12",
+        "seed_mae": 2.166667,
+        "top_25_mae": 3.16,
+        "top_25_overlap": 23,
+        "top_12_matches": 10,
+        "top_4_matches": 4,
+        "exact_ranks": 5,
+        "missed_top12": [
+          "Alabama",
+          "BYU"
+        ],
+        "extra_top12": [
+          "Indiana",
+          "Ohio State"
+        ]
+      }
+    },
+    {
+      "group": "mixed|cfp_off_ap_on|0.7",
+      "agent_id": "M08",
+      "model": "glm",
+      "persona": "performatively_unbiased",
+      "score": {
+        "spearman": 0.930716,
+        "kendall_tau_b": 0.780579,
+        "top_15_mae": 2.266667,
+        "top_12_overlap": "10/12",
+        "seed_mae": 2.416667,
+        "top_25_mae": 2.28,
+        "top_25_overlap": 22,
+        "top_12_matches": 10,
+        "top_4_matches": 3,
+        "exact_ranks": 6,
+        "missed_top12": [
+          "UCLA",
+          "Oregon"
+        ],
+        "extra_top12": [
+          "Indiana",
+          "Iowa"
+        ]
+      }
+    },
+    {
+      "group": "mixed|cfp_off_ap_on|0.7",
+      "agent_id": "M09",
+      "model": "deepseek",
+      "persona": "head_to_head_first",
+      "score": {
+        "spearman": 0.902892,
+        "kendall_tau_b": 0.77445,
+        "top_15_mae": 2.333333,
+        "top_12_overlap": "11/12",
+        "seed_mae": 1.583333,
+        "top_25_mae": 2.4,
+        "top_25_overlap": 21,
+        "top_12_matches": 11,
+        "top_4_matches": 3,
+        "exact_ranks": 4,
+        "missed_top12": [
+          "Oregon"
+        ],
+        "extra_top12": [
+          "Indiana"
+        ]
+      }
+    },
+    {
+      "group": "mixed|cfp_off_ap_on|0.7",
+      "agent_id": "M10",
+      "model": "gemini",
+      "persona": "eye_test",
+      "score": {
+        "spearman": 0.951337,
+        "kendall_tau_b": 0.838065,
+        "top_15_mae": 2.0,
+        "top_12_overlap": "11/12",
+        "seed_mae": 2.333333,
+        "top_25_mae": 1.6,
+        "top_25_overlap": 23,
+        "top_12_matches": 11,
+        "top_4_matches": 3,
+        "exact_ranks": 9,
+        "missed_top12": [
+          "Oregon"
+        ],
+        "extra_top12": [
+          "Indiana"
+        ]
+      }
+    },
+    {
+      "group": "mixed|cfp_off_ap_on|0.7",
+      "agent_id": "M11",
+      "model": "haiku",
+      "persona": "eye_test",
+      "score": {
+        "spearman": 0.862858,
+        "kendall_tau_b": 0.711186,
+        "top_15_mae": 2.533333,
+        "top_12_overlap": "9/12",
+        "seed_mae": 2.5,
+        "top_25_mae": 2.36,
+        "top_25_overlap": 23,
+        "top_12_matches": 9,
+        "top_4_matches": 3,
+        "exact_ranks": 6,
+        "missed_top12": [
+          "Wake Forest",
+          "UCLA",
+          "Oregon"
+        ],
+        "extra_top12": [
+          "Ohio State",
+          "Indiana",
+          "Iowa"
+        ]
+      }
+    },
+    {
+      "group": "mixed|cfp_off_ap_on|0.7",
+      "agent_id": "M12",
+      "model": "luna",
+      "persona": "ap_anchored",
+      "score": {
+        "spearman": 0.911329,
+        "kendall_tau_b": 0.771287,
+        "top_15_mae": 2.733333,
+        "top_12_overlap": "11/12",
+        "seed_mae": 2.666667,
+        "top_25_mae": 2.56,
+        "top_25_overlap": 23,
+        "top_12_matches": 11,
+        "top_4_matches": 3,
+        "exact_ranks": 4,
+        "missed_top12": [
+          "BYU"
+        ],
+        "extra_top12": [
+          "Indiana"
+        ]
+      }
+    },
+    {
+      "group": "mixed|cfp_off_ap_on|0.7",
+      "agent_id": "M13",
+      "model": "glm",
+      "persona": "ap_anchored",
+      "score": {
+        "spearman": 0.971517,
+        "kendall_tau_b": 0.881083,
+        "top_15_mae": 1.2,
+        "top_12_overlap": "11/12",
+        "seed_mae": 1.25,
+        "top_25_mae": 1.36,
+        "top_25_overlap": 22,
+        "top_12_matches": 11,
+        "top_4_matches": 3,
+        "exact_ranks": 9,
+        "missed_top12": [
+          "UCLA"
+        ],
+        "extra_top12": [
+          "Indiana"
+        ]
+      }
+    },
+    {
+      "group": "mixed|cfp_off_ap_on|0.7",
+      "agent_id": "M14",
+      "model": "luna",
+      "persona": "brand_bias",
+      "score": {
+        "spearman": 0.905312,
+        "kendall_tau_b": 0.747078,
+        "top_15_mae": 2.866667,
+        "top_12_overlap": "11/12",
+        "seed_mae": 2.583333,
+        "top_25_mae": 2.84,
+        "top_25_overlap": 22,
+        "top_12_matches": 11,
+        "top_4_matches": 4,
+        "exact_ranks": 1,
+        "missed_top12": [
+          "BYU"
+        ],
+        "extra_top12": [
+          "Indiana"
+        ]
+      }
+    },
+    {
+      "group": "mixed|cfp_on_ap_off|0.3",
+      "agent_id": "M01",
+      "model": "luna",
+      "persona": "metrics_heavy",
+      "score": {
+        "spearman": 0.87067,
+        "kendall_tau_b": 0.693476,
+        "top_15_mae": 3.066667,
+        "top_12_overlap": "11/12",
+        "seed_mae": 2.666667,
+        "top_25_mae": 3.36,
+        "top_25_overlap": 22,
+        "top_12_matches": 11,
+        "top_4_matches": 3,
+        "exact_ranks": 1,
+        "missed_top12": [
+          "BYU"
+        ],
+        "extra_top12": [
+          "Indiana"
+        ]
+      }
+    },
+    {
+      "group": "mixed|cfp_on_ap_off|0.3",
+      "agent_id": "M02",
+      "model": "haiku",
+      "persona": "metrics_heavy",
+      "score": {
+        "spearman": 0.859892,
+        "kendall_tau_b": 0.706877,
+        "top_15_mae": 2.266667,
+        "top_12_overlap": "11/12",
+        "seed_mae": 2.166667,
+        "top_25_mae": 2.8,
+        "top_25_overlap": 22,
+        "top_12_matches": 11,
+        "top_4_matches": 3,
+        "exact_ranks": 4,
+        "missed_top12": [
+          "Tennessee"
+        ],
+        "extra_top12": [
+          "Ohio State"
+        ]
+      }
+    },
+    {
+      "group": "mixed|cfp_on_ap_off|0.3",
+      "agent_id": "M03",
+      "model": "gemini",
+      "persona": "head_to_head_first",
+      "score": {
+        "spearman": 0.925327,
+        "kendall_tau_b": 0.780579,
+        "top_15_mae": 1.6,
+        "top_12_overlap": "11/12",
+        "seed_mae": 1.833333,
+        "top_25_mae": 2.2,
+        "top_25_overlap": 22,
+        "top_12_matches": 11,
+        "top_4_matches": 4,
+        "exact_ranks": 7,
+        "missed_top12": [
+          "Oregon"
+        ],
+        "extra_top12": [
+          "Indiana"
+        ]
+      }
+    },
+    {
+      "group": "mixed|cfp_on_ap_off|0.3",
+      "agent_id": "M04",
+      "model": "deepseek",
+      "persona": "sec_tilt",
+      "score": {
+        "spearman": 0.726713,
+        "kendall_tau_b": 0.599673,
+        "top_15_mae": 3.2,
+        "top_12_overlap": "9/12",
+        "seed_mae": 2.5,
+        "top_25_mae": 3.72,
+        "top_25_overlap": 22,
+        "top_12_matches": 9,
+        "top_4_matches": 2,
+        "exact_ranks": 3,
+        "missed_top12": [
+          "Wake Forest",
+          "BYU",
+          "Oregon"
+        ],
+        "extra_top12": [
+          "Ole Miss",
+          "Oklahoma",
+          "Indiana"
+        ]
+      }
+    },
+    {
+      "group": "mixed|cfp_on_ap_off|0.3",
+      "agent_id": "M05",
+      "model": "glm",
+      "persona": "sec_tilt",
+      "score": {
+        "spearman": 0.917535,
+        "kendall_tau_b": 0.77445,
+        "top_15_mae": 1.8,
+        "top_12_overlap": "11/12",
+        "seed_mae": 1.5,
+        "top_25_mae": 2.36,
+        "top_25_overlap": 21,
+        "top_12_matches": 11,
+        "top_4_matches": 2,
+        "exact_ranks": 4,
+        "missed_top12": [
+          "Oregon"
+        ],
+        "extra_top12": [
+          "Indiana"
+        ]
+      }
+    },
+    {
+      "group": "mixed|cfp_on_ap_off|0.3",
+      "agent_id": "M06",
+      "model": "minimax",
+      "persona": "big_ten_tilt",
+      "score": {
+        "spearman": 0.761355,
+        "kendall_tau_b": 0.619773,
+        "top_15_mae": 3.066667,
+        "top_12_overlap": "10/12",
+        "seed_mae": 2.75,
+        "top_25_mae": 3.52,
+        "top_25_overlap": 22,
+        "top_12_matches": 10,
+        "top_4_matches": 3,
+        "exact_ranks": 6,
+        "missed_top12": [
+          "Wake Forest",
+          "BYU"
+        ],
+        "extra_top12": [
+          "Indiana",
+          "Ohio State"
+        ]
+      }
+    },
+    {
+      "group": "mixed|cfp_on_ap_off|0.3",
+      "agent_id": "M07",
+      "model": "minimax",
+      "persona": "big_ten_tilt",
+      "score": {
+        "spearman": 0.60816,
+        "kendall_tau_b": 0.432166,
+        "top_15_mae": 5.733333,
+        "top_12_overlap": "9/12",
+        "seed_mae": 4.583333,
+        "top_25_mae": 5.12,
+        "top_25_overlap": 22,
+        "top_12_matches": 9,
+        "top_4_matches": 1,
+        "exact_ranks": 2,
+        "missed_top12": [
+          "Wake Forest",
+          "BYU",
+          "Texas Tech"
+        ],
+        "extra_top12": [
+          "Indiana",
+          "Ohio State",
+          "Iowa"
+        ]
+      }
+    },
+    {
+      "group": "mixed|cfp_on_ap_off|0.3",
+      "agent_id": "M08",
+      "model": "glm",
+      "persona": "performatively_unbiased",
+      "score": {
+        "spearman": 0.922248,
+        "kendall_tau_b": 0.767179,
+        "top_15_mae": 2.2,
+        "top_12_overlap": "10/12",
+        "seed_mae": 2.166667,
+        "top_25_mae": 2.56,
+        "top_25_overlap": 22,
+        "top_12_matches": 10,
+        "top_4_matches": 3,
+        "exact_ranks": 2,
+        "missed_top12": [
+          "UCLA",
+          "Oregon"
+        ],
+        "extra_top12": [
+          "Indiana",
+          "Iowa"
+        ]
+      }
+    },
+    {
+      "group": "mixed|cfp_on_ap_off|0.3",
+      "agent_id": "M09",
+      "model": "deepseek",
+      "persona": "head_to_head_first",
+      "score": {
+        "spearman": 0.864511,
+        "kendall_tau_b": 0.693476,
+        "top_15_mae": 3.133333,
+        "top_12_overlap": "11/12",
+        "seed_mae": 2.666667,
+        "top_25_mae": 3.08,
+        "top_25_overlap": 22,
+        "top_12_matches": 11,
+        "top_4_matches": 3,
+        "exact_ranks": 5,
+        "missed_top12": [
+          "Wake Forest"
+        ],
+        "extra_top12": [
+          "Indiana"
+        ]
+      }
+    },
+    {
+      "group": "mixed|cfp_on_ap_off|0.3",
+      "agent_id": "M10",
+      "model": "gemini",
+      "persona": "eye_test",
+      "score": {
+        "spearman": 0.944573,
+        "kendall_tau_b": 0.827481,
+        "top_15_mae": 1.466667,
+        "top_12_overlap": "11/12",
+        "seed_mae": 1.416667,
+        "top_25_mae": 1.96,
+        "top_25_overlap": 22,
+        "top_12_matches": 11,
+        "top_4_matches": 3,
+        "exact_ranks": 5,
+        "missed_top12": [
+          "Oregon"
+        ],
+        "extra_top12": [
+          "Indiana"
+        ]
+      }
+    },
+    {
+      "group": "mixed|cfp_on_ap_off|0.3",
+      "agent_id": "M11",
+      "model": "haiku",
+      "persona": "eye_test",
+      "score": {
+        "spearman": 0.838337,
+        "kendall_tau_b": 0.680076,
+        "top_15_mae": 3.0,
+        "top_12_overlap": "10/12",
+        "seed_mae": 2.583333,
+        "top_25_mae": 3.28,
+        "top_25_overlap": 22,
+        "top_12_matches": 10,
+        "top_4_matches": 3,
+        "exact_ranks": 4,
+        "missed_top12": [
+          "UCLA",
+          "Texas Tech"
+        ],
+        "extra_top12": [
+          "Ohio State",
+          "Indiana"
+        ]
+      }
+    },
+    {
+      "group": "mixed|cfp_on_ap_off|0.3",
+      "agent_id": "M12",
+      "model": "luna",
+      "persona": "ap_anchored",
+      "score": {
+        "spearman": 0.918254,
+        "kendall_tau_b": 0.764609,
+        "top_15_mae": 2.533333,
+        "top_12_overlap": "11/12",
+        "seed_mae": 2.0,
+        "top_25_mae": 2.52,
+        "top_25_overlap": 23,
+        "top_12_matches": 11,
+        "top_4_matches": 3,
+        "exact_ranks": 4,
+        "missed_top12": [
+          "BYU"
+        ],
+        "extra_top12": [
+          "Indiana"
+        ]
+      }
+    },
+    {
+      "group": "mixed|cfp_on_ap_off|0.3",
+      "agent_id": "M13",
+      "model": "glm",
+      "persona": "ap_anchored",
+      "score": {
+        "spearman": 0.969802,
+        "kendall_tau_b": 0.884809,
+        "top_15_mae": 1.066667,
+        "top_12_overlap": "11/12",
+        "seed_mae": 1.083333,
+        "top_25_mae": 1.56,
+        "top_25_overlap": 23,
+        "top_12_matches": 11,
+        "top_4_matches": 4,
+        "exact_ranks": 7,
+        "missed_top12": [
+          "Oregon"
+        ],
+        "extra_top12": [
+          "Indiana"
+        ]
+      }
+    },
+    {
+      "group": "mixed|cfp_on_ap_off|0.3",
+      "agent_id": "M14",
+      "model": "luna",
+      "persona": "brand_bias",
+      "score": {
+        "spearman": 0.873605,
+        "kendall_tau_b": 0.700372,
+        "top_15_mae": 3.2,
+        "top_12_overlap": "11/12",
+        "seed_mae": 2.75,
+        "top_25_mae": 3.24,
+        "top_25_overlap": 21,
+        "top_12_matches": 11,
+        "top_4_matches": 3,
+        "exact_ranks": 2,
+        "missed_top12": [
+          "UCLA"
+        ],
+        "extra_top12": [
+          "Indiana"
+        ]
+      }
+    },
+    {
+      "group": "mixed|cfp_on_ap_off|0.7",
+      "agent_id": "M01",
+      "model": "luna",
+      "persona": "metrics_heavy",
+      "score": {
+        "spearman": 0.872979,
+        "kendall_tau_b": 0.706877,
+        "top_15_mae": 2.866667,
+        "top_12_overlap": "11/12",
+        "seed_mae": 2.583333,
+        "top_25_mae": 3.2,
+        "top_25_overlap": 22,
+        "top_12_matches": 11,
+        "top_4_matches": 3,
+        "exact_ranks": 2,
+        "missed_top12": [
+          "BYU"
+        ],
+        "extra_top12": [
+          "Indiana"
+        ]
+      }
+    },
+    {
+      "group": "mixed|cfp_on_ap_off|0.7",
+      "agent_id": "M02",
+      "model": "haiku",
+      "persona": "metrics_heavy",
+      "score": {
+        "spearman": 0.836798,
+        "kendall_tau_b": 0.666675,
+        "top_15_mae": 3.133333,
+        "top_12_overlap": "10/12",
+        "seed_mae": 2.583333,
+        "top_25_mae": 3.16,
+        "top_25_overlap": 22,
+        "top_12_matches": 10,
+        "top_4_matches": 3,
+        "exact_ranks": 4,
+        "missed_top12": [
+          "Wake Forest",
+          "UCLA"
+        ],
+        "extra_top12": [
+          "Ohio State",
+          "Indiana"
+        ]
+      }
+    },
+    {
+      "group": "mixed|cfp_on_ap_off|0.7",
+      "agent_id": "M03",
+      "model": "gemini",
+      "persona": "head_to_head_first",
+      "score": {
+        "spearman": 0.939402,
+        "kendall_tau_b": 0.812279,
+        "top_15_mae": 1.6,
+        "top_12_overlap": "11/12",
+        "seed_mae": 1.833333,
+        "top_25_mae": 2.56,
+        "top_25_overlap": 18,
+        "top_12_matches": 11,
+        "top_4_matches": 4,
+        "exact_ranks": 7,
+        "missed_top12": [
+          "Oregon"
+        ],
+        "extra_top12": [
+          "Indiana"
+        ]
+      }
+    },
+    {
+      "group": "mixed|cfp_on_ap_off|0.7",
+      "agent_id": "M04",
+      "model": "deepseek",
+      "persona": "sec_tilt",
+      "score": {
+        "spearman": 0.721774,
+        "kendall_tau_b": 0.579154,
+        "top_15_mae": 3.333333,
+        "top_12_overlap": "9/12",
+        "seed_mae": 2.666667,
+        "top_25_mae": 3.96,
+        "top_25_overlap": 21,
+        "top_12_matches": 9,
+        "top_4_matches": 2,
+        "exact_ranks": 2,
+        "missed_top12": [
+          "Wake Forest",
+          "UCLA",
+          "Oregon"
+        ],
+        "extra_top12": [
+          "Ole Miss",
+          "Oklahoma",
+          "Indiana"
+        ]
+      }
+    },
+    {
+      "group": "mixed|cfp_on_ap_off|0.7",
+      "agent_id": "M05",
+      "model": "glm",
+      "persona": "sec_tilt",
+      "score": {
+        "spearman": 0.932256,
+        "kendall_tau_b": 0.79398,
+        "top_15_mae": 1.8,
+        "top_12_overlap": "11/12",
+        "seed_mae": 1.583333,
+        "top_25_mae": 2.4,
+        "top_25_overlap": 22,
+        "top_12_matches": 11,
+        "top_4_matches": 3,
+        "exact_ranks": 3,
+        "missed_top12": [
+          "UCLA"
+        ],
+        "extra_top12": [
+          "Indiana"
+        ]
+      }
+    },
+    {
+      "group": "mixed|cfp_on_ap_off|0.7",
+      "agent_id": "M06",
+      "model": "minimax",
+      "persona": "big_ten_tilt",
+      "score": {
+        "spearman": 0.645882,
+        "kendall_tau_b": 0.51927,
+        "top_15_mae": 5.266667,
+        "top_12_overlap": "9/12",
+        "seed_mae": 4.916667,
+        "top_25_mae": 4.68,
+        "top_25_overlap": 22,
+        "top_12_matches": 9,
+        "top_4_matches": 1,
+        "exact_ranks": 2,
+        "missed_top12": [
+          "Wake Forest",
+          "BYU",
+          "Texas Tech"
+        ],
+        "extra_top12": [
+          "Ohio State",
+          "Indiana",
+          "Iowa"
+        ]
+      }
+    },
+    {
+      "group": "mixed|cfp_on_ap_off|0.7",
+      "agent_id": "M07",
+      "model": "minimax",
+      "persona": "big_ten_tilt",
+      "score": {
+        "spearman": 0.649731,
+        "kendall_tau_b": 0.505869,
+        "top_15_mae": 5.133333,
+        "top_12_overlap": "9/12",
+        "seed_mae": 4.583333,
+        "top_25_mae": 4.88,
+        "top_25_overlap": 22,
+        "top_12_matches": 9,
+        "top_4_matches": 1,
+        "exact_ranks": 2,
+        "missed_top12": [
+          "Alabama",
+          "Wake Forest",
+          "BYU"
+        ],
+        "extra_top12": [
+          "Ohio State",
+          "Indiana",
+          "Iowa"
+        ]
+      }
+    },
+    {
+      "group": "mixed|cfp_on_ap_off|0.7",
+      "agent_id": "M08",
+      "model": "glm",
+      "persona": "performatively_unbiased",
+      "score": {
+        "spearman": 0.919169,
+        "kendall_tau_b": 0.753778,
+        "top_15_mae": 2.2,
+        "top_12_overlap": "11/12",
+        "seed_mae": 2.0,
+        "top_25_mae": 2.52,
+        "top_25_overlap": 22,
+        "top_12_matches": 11,
+        "top_4_matches": 3,
+        "exact_ranks": 4,
+        "missed_top12": [
+          "Oregon"
+        ],
+        "extra_top12": [
+          "Indiana"
+        ]
+      }
+    },
+    {
+      "group": "mixed|cfp_on_ap_off|0.7",
+      "agent_id": "M09",
+      "model": "deepseek",
+      "persona": "head_to_head_first",
+      "score": {
+        "spearman": 0.861432,
+        "kendall_tau_b": 0.720277,
+        "top_15_mae": 2.866667,
+        "top_12_overlap": "10/12",
+        "seed_mae": 2.5,
+        "top_25_mae": 2.88,
+        "top_25_overlap": 22,
+        "top_12_matches": 10,
+        "top_4_matches": 3,
+        "exact_ranks": 4,
+        "missed_top12": [
+          "Alabama",
+          "Oregon"
+        ],
+        "extra_top12": [
+          "Indiana",
+          "Ole Miss"
+        ]
+      }
+    },
+    {
+      "group": "mixed|cfp_on_ap_off|0.7",
+      "agent_id": "M10",
+      "model": "gemini",
+      "persona": "eye_test",
+      "score": {
+        "spearman": 0.962279,
+        "kendall_tau_b": 0.840882,
+        "top_15_mae": 1.333333,
+        "top_12_overlap": "11/12",
+        "seed_mae": 1.416667,
+        "top_25_mae": 1.72,
+        "top_25_overlap": 22,
+        "top_12_matches": 11,
+        "top_4_matches": 3,
+        "exact_ranks": 6,
+        "missed_top12": [
+          "Oregon"
+        ],
+        "extra_top12": [
+          "Indiana"
+        ]
+      }
+    },
+    {
+      "group": "mixed|cfp_on_ap_off|0.7",
+      "agent_id": "M11",
+      "model": "haiku",
+      "persona": "eye_test",
+      "score": {
+        "spearman": 0.755966,
+        "kendall_tau_b": 0.606373,
+        "top_15_mae": 3.533333,
+        "top_12_overlap": "10/12",
+        "seed_mae": 3.333333,
+        "top_25_mae": 3.8,
+        "top_25_overlap": 22,
+        "top_12_matches": 10,
+        "top_4_matches": 3,
+        "exact_ranks": 3,
+        "missed_top12": [
+          "UCLA",
+          "BYU"
+        ],
+        "extra_top12": [
+          "Ohio State",
+          "Indiana"
+        ]
+      }
+    },
+    {
+      "group": "mixed|cfp_on_ap_off|0.7",
+      "agent_id": "M12",
+      "model": "luna",
+      "persona": "ap_anchored",
+      "score": {
+        "spearman": 0.909021,
+        "kendall_tau_b": 0.744575,
+        "top_15_mae": 2.666667,
+        "top_12_overlap": "11/12",
+        "seed_mae": 2.25,
+        "top_25_mae": 2.6,
+        "top_25_overlap": 23,
+        "top_12_matches": 11,
+        "top_4_matches": 3,
+        "exact_ranks": 3,
+        "missed_top12": [
+          "BYU"
+        ],
+        "extra_top12": [
+          "Indiana"
+        ]
+      }
+    },
+    {
+      "group": "mixed|cfp_on_ap_off|0.7",
+      "agent_id": "M13",
+      "model": "glm",
+      "persona": "ap_anchored",
+      "score": {
+        "spearman": 0.93441,
+        "kendall_tau_b": 0.824709,
+        "top_15_mae": 1.933333,
+        "top_12_overlap": "11/12",
+        "seed_mae": 1.916667,
+        "top_25_mae": 2.16,
+        "top_25_overlap": 23,
+        "top_12_matches": 11,
+        "top_4_matches": 3,
+        "exact_ranks": 5,
+        "missed_top12": [
+          "BYU"
+        ],
+        "extra_top12": [
+          "Indiana"
+        ]
+      }
+    },
+    {
+      "group": "mixed|cfp_on_ap_off|0.7",
+      "agent_id": "M14",
+      "model": "luna",
+      "persona": "brand_bias",
+      "score": {
+        "spearman": 0.8474,
+        "kendall_tau_b": 0.666701,
+        "top_15_mae": 3.4,
+        "top_12_overlap": "11/12",
+        "seed_mae": 3.083333,
+        "top_25_mae": 3.44,
+        "top_25_overlap": 21,
+        "top_12_matches": 11,
+        "top_4_matches": 2,
+        "exact_ranks": 2,
+        "missed_top12": [
+          "Texas"
+        ],
+        "extra_top12": [
+          "Indiana"
+        ]
+      }
+    },
+    {
+      "group": "mixed|cfp_on_ap_on|0.3",
+      "agent_id": "M01",
+      "model": "luna",
+      "persona": "metrics_heavy",
+      "score": {
+        "spearman": 0.8699,
+        "kendall_tau_b": 0.706877,
+        "top_15_mae": 2.4,
+        "top_12_overlap": "11/12",
+        "seed_mae": 2.166667,
+        "top_25_mae": 3.04,
+        "top_25_overlap": 22,
+        "top_12_matches": 11,
+        "top_4_matches": 3,
+        "exact_ranks": 4,
+        "missed_top12": [
+          "BYU"
+        ],
+        "extra_top12": [
+          "Indiana"
+        ]
+      }
+    },
+    {
+      "group": "mixed|cfp_on_ap_on|0.3",
+      "agent_id": "M02",
+      "model": "haiku",
+      "persona": "metrics_heavy",
+      "score": {
+        "spearman": 0.909161,
+        "kendall_tau_b": 0.773879,
+        "top_15_mae": 1.733333,
+        "top_12_overlap": "10/12",
+        "seed_mae": 1.5,
+        "top_25_mae": 2.32,
+        "top_25_overlap": 22,
+        "top_12_matches": 10,
+        "top_4_matches": 3,
+        "exact_ranks": 4,
+        "missed_top12": [
+          "Texas Tech",
+          "Oregon"
+        ],
+        "extra_top12": [
+          "Indiana",
+          "Ohio State"
+        ]
+      }
+    },
+    {
+      "group": "mixed|cfp_on_ap_on|0.3",
+      "agent_id": "M03",
+      "model": "gemini",
+      "persona": "head_to_head_first",
+      "score": {
+        "spearman": 0.928325,
+        "kendall_tau_b": 0.794653,
+        "top_15_mae": 1.733333,
+        "top_12_overlap": "11/12",
+        "seed_mae": 2.0,
+        "top_25_mae": 2.48,
+        "top_25_overlap": 21,
+        "top_12_matches": 11,
+        "top_4_matches": 3,
+        "exact_ranks": 6,
+        "missed_top12": [
+          "Oregon"
+        ],
+        "extra_top12": [
+          "Indiana"
+        ]
+      }
+    },
+    {
+      "group": "mixed|cfp_on_ap_on|0.3",
+      "agent_id": "M04",
+      "model": "deepseek",
+      "persona": "sec_tilt",
+      "score": {
+        "spearman": 0.860662,
+        "kendall_tau_b": 0.686776,
+        "top_15_mae": 2.8,
+        "top_12_overlap": "11/12",
+        "seed_mae": 1.666667,
+        "top_25_mae": 3.2,
+        "top_25_overlap": 22,
+        "top_12_matches": 11,
+        "top_4_matches": 2,
+        "exact_ranks": 1,
+        "missed_top12": [
+          "Oregon"
+        ],
+        "extra_top12": [
+          "Indiana"
+        ]
+      }
+    },
+    {
+      "group": "mixed|cfp_on_ap_on|0.3",
+      "agent_id": "M05",
+      "model": "glm",
+      "persona": "sec_tilt",
+      "score": {
+        "spearman": 0.95843,
+        "kendall_tau_b": 0.840882,
+        "top_15_mae": 1.466667,
+        "top_12_overlap": "11/12",
+        "seed_mae": 1.416667,
+        "top_25_mae": 1.68,
+        "top_25_overlap": 22,
+        "top_12_matches": 11,
+        "top_4_matches": 3,
+        "exact_ranks": 6,
+        "missed_top12": [
+          "UCLA"
+        ],
+        "extra_top12": [
+          "Indiana"
+        ]
+      }
+    },
+    {
+      "group": "mixed|cfp_on_ap_on|0.3",
+      "agent_id": "M06",
+      "model": "minimax",
+      "persona": "big_ten_tilt",
+      "score": {
+        "spearman": 0.644342,
+        "kendall_tau_b": 0.499169,
+        "top_15_mae": 5.066667,
+        "top_12_overlap": "9/12",
+        "seed_mae": 4.666667,
+        "top_25_mae": 4.4,
+        "top_25_overlap": 22,
+        "top_12_matches": 9,
+        "top_4_matches": 1,
+        "exact_ranks": 4,
+        "missed_top12": [
+          "Wake Forest",
+          "BYU",
+          "Texas Tech"
+        ],
+        "extra_top12": [
+          "Ohio State",
+          "Indiana",
+          "Iowa"
+        ]
+      }
+    },
+    {
+      "group": "mixed|cfp_on_ap_on|0.3",
+      "agent_id": "M07",
+      "model": "minimax",
+      "persona": "big_ten_tilt",
+      "score": {
+        "spearman": 0.779831,
+        "kendall_tau_b": 0.599673,
+        "top_15_mae": 3.733333,
+        "top_12_overlap": "9/12",
+        "seed_mae": 3.083333,
+        "top_25_mae": 3.96,
+        "top_25_overlap": 22,
+        "top_12_matches": 9,
+        "top_4_matches": 4,
+        "exact_ranks": 2,
+        "missed_top12": [
+          "Alabama",
+          "Wake Forest",
+          "BYU"
+        ],
+        "extra_top12": [
+          "Indiana",
+          "Ohio State",
+          "Iowa"
+        ]
+      }
+    },
+    {
+      "group": "mixed|cfp_on_ap_on|0.3",
+      "agent_id": "M08",
+      "model": "glm",
+      "persona": "performatively_unbiased",
+      "score": {
+        "spearman": 0.941494,
+        "kendall_tau_b": 0.80738,
+        "top_15_mae": 1.6,
+        "top_12_overlap": "11/12",
+        "seed_mae": 1.5,
+        "top_25_mae": 2,
+        "top_25_overlap": 22,
+        "top_12_matches": 11,
+        "top_4_matches": 3,
+        "exact_ranks": 5,
+        "missed_top12": [
+          "Oregon"
+        ],
+        "extra_top12": [
+          "Indiana"
+        ]
+      }
+    },
+    {
+      "group": "mixed|cfp_on_ap_on|0.3",
+      "agent_id": "M09",
+      "model": "deepseek",
+      "persona": "head_to_head_first",
+      "score": {
+        "spearman": 0.867591,
+        "kendall_tau_b": 0.700176,
+        "top_15_mae": 3.466667,
+        "top_12_overlap": "11/12",
+        "seed_mae": 2.583333,
+        "top_25_mae": 2.92,
+        "top_25_overlap": 22,
+        "top_12_matches": 11,
+        "top_4_matches": 3,
+        "exact_ranks": 5,
+        "missed_top12": [
+          "Wake Forest"
+        ],
+        "extra_top12": [
+          "Indiana"
+        ]
+      }
+    },
+    {
+      "group": "mixed|cfp_on_ap_on|0.3",
+      "agent_id": "M10",
+      "model": "gemini",
+      "persona": "eye_test",
+      "score": {
+        "spearman": 0.977496,
+        "kendall_tau_b": 0.891487,
+        "top_15_mae": 1.333333,
+        "top_12_overlap": "11/12",
+        "seed_mae": 1.416667,
+        "top_25_mae": 1.24,
+        "top_25_overlap": 23,
+        "top_12_matches": 11,
+        "top_4_matches": 3,
+        "exact_ranks": 9,
+        "missed_top12": [
+          "Oregon"
+        ],
+        "extra_top12": [
+          "Indiana"
+        ]
+      }
+    },
+    {
+      "group": "mixed|cfp_on_ap_on|0.3",
+      "agent_id": "M11",
+      "model": "haiku",
+      "persona": "eye_test",
+      "score": {
+        "spearman": 0.81131,
+        "kendall_tau_b": 0.63773,
+        "top_15_mae": 3.6,
+        "top_12_overlap": "9/12",
+        "seed_mae": 3.0,
+        "top_25_mae": 3.6,
+        "top_25_overlap": 23,
+        "top_12_matches": 9,
+        "top_4_matches": 3,
+        "exact_ranks": 1,
+        "missed_top12": [
+          "Tennessee",
+          "Wake Forest",
+          "UCLA"
+        ],
+        "extra_top12": [
+          "Indiana",
+          "Ohio State",
+          "Arizona"
+        ]
+      }
+    },
+    {
+      "group": "mixed|cfp_on_ap_on|0.3",
+      "agent_id": "M12",
+      "model": "luna",
+      "persona": "ap_anchored",
+      "score": {
+        "spearman": 0.939027,
+        "kendall_tau_b": 0.804676,
+        "top_15_mae": 1.866667,
+        "top_12_overlap": "11/12",
+        "seed_mae": 1.75,
+        "top_25_mae": 2,
+        "top_25_overlap": 23,
+        "top_12_matches": 11,
+        "top_4_matches": 3,
+        "exact_ranks": 5,
+        "missed_top12": [
+          "BYU"
+        ],
+        "extra_top12": [
+          "Indiana"
+        ]
+      }
+    },
+    {
+      "group": "mixed|cfp_on_ap_on|0.3",
+      "agent_id": "M13",
+      "model": "glm",
+      "persona": "ap_anchored",
+      "score": {
+        "spearman": 0.976726,
+        "kendall_tau_b": 0.884809,
+        "top_15_mae": 1.2,
+        "top_12_overlap": "11/12",
+        "seed_mae": 1.333333,
+        "top_25_mae": 1.36,
+        "top_25_overlap": 23,
+        "top_12_matches": 11,
+        "top_4_matches": 3,
+        "exact_ranks": 9,
+        "missed_top12": [
+          "Oregon"
+        ],
+        "extra_top12": [
+          "Indiana"
+        ]
+      }
+    },
+    {
+      "group": "mixed|cfp_on_ap_on|0.3",
+      "agent_id": "M14",
+      "model": "luna",
+      "persona": "brand_bias",
+      "score": {
+        "spearman": 0.907482,
+        "kendall_tau_b": 0.751253,
+        "top_15_mae": 2.666667,
+        "top_12_overlap": "11/12",
+        "seed_mae": 2.583333,
+        "top_25_mae": 2.6,
+        "top_25_overlap": 23,
+        "top_12_matches": 11,
+        "top_4_matches": 3,
+        "exact_ranks": 3,
+        "missed_top12": [
+          "Wake Forest"
+        ],
+        "extra_top12": [
+          "Indiana"
+        ]
+      }
+    },
+    {
+      "group": "mixed|cfp_on_ap_on|0.7",
+      "agent_id": "M01",
+      "model": "luna",
+      "persona": "metrics_heavy",
+      "score": {
+        "spearman": 0.896711,
+        "kendall_tau_b": 0.737898,
+        "top_15_mae": 2.266667,
+        "top_12_overlap": "11/12",
+        "seed_mae": 1.916667,
+        "top_25_mae": 2.68,
+        "top_25_overlap": 23,
+        "top_12_matches": 11,
+        "top_4_matches": 4,
+        "exact_ranks": 3,
+        "missed_top12": [
+          "BYU"
+        ],
+        "extra_top12": [
+          "Indiana"
+        ]
+      }
+    },
+    {
+      "group": "mixed|cfp_on_ap_on|0.7",
+      "agent_id": "M02",
+      "model": "haiku",
+      "persona": "metrics_heavy",
+      "score": {
+        "spearman": 0.848345,
+        "kendall_tau_b": 0.713577,
+        "top_15_mae": 2.133333,
+        "top_12_overlap": "10/12",
+        "seed_mae": 1.666667,
+        "top_25_mae": 2.76,
+        "top_25_overlap": 22,
+        "top_12_matches": 10,
+        "top_4_matches": 4,
+        "exact_ranks": 5,
+        "missed_top12": [
+          "UCLA",
+          "Oregon"
+        ],
+        "extra_top12": [
+          "Ohio State",
+          "Indiana"
+        ]
+      }
+    },
+    {
+      "group": "mixed|cfp_on_ap_on|0.7",
+      "agent_id": "M03",
+      "model": "gemini",
+      "persona": "head_to_head_first",
+      "score": {
+        "spearman": 0.922248,
+        "kendall_tau_b": 0.78728,
+        "top_15_mae": 1.866667,
+        "top_12_overlap": "11/12",
+        "seed_mae": 2.0,
+        "top_25_mae": 2.44,
+        "top_25_overlap": 22,
+        "top_12_matches": 11,
+        "top_4_matches": 3,
+        "exact_ranks": 4,
+        "missed_top12": [
+          "Oregon"
+        ],
+        "extra_top12": [
+          "Indiana"
+        ]
+      }
+    },
+    {
+      "group": "mixed|cfp_on_ap_on|0.7",
+      "agent_id": "M04",
+      "model": "deepseek",
+      "persona": "sec_tilt",
+      "score": {
+        "spearman": 0.854504,
+        "kendall_tau_b": 0.680076,
+        "top_15_mae": 2.733333,
+        "top_12_overlap": "11/12",
+        "seed_mae": 1.333333,
+        "top_25_mae": 3.2,
+        "top_25_overlap": 22,
+        "top_12_matches": 11,
+        "top_4_matches": 2,
+        "exact_ranks": 4,
+        "missed_top12": [
+          "Oregon"
+        ],
+        "extra_top12": [
+          "Indiana"
+        ]
+      }
+    },
+    {
+      "group": "mixed|cfp_on_ap_on|0.7",
+      "agent_id": "M05",
+      "model": "glm",
+      "persona": "sec_tilt",
+      "score": {
+        "spearman": 0.874519,
+        "kendall_tau_b": 0.726977,
+        "top_15_mae": 2.0,
+        "top_12_overlap": "10/12",
+        "seed_mae": 2.083333,
+        "top_25_mae": 2.68,
+        "top_25_overlap": 22,
+        "top_12_matches": 10,
+        "top_4_matches": 2,
+        "exact_ranks": 6,
+        "missed_top12": [
+          "UCLA",
+          "Oregon"
+        ],
+        "extra_top12": [
+          "Indiana",
+          "Iowa"
+        ]
+      }
+    },
+    {
+      "group": "mixed|cfp_on_ap_on|0.7",
+      "agent_id": "M06",
+      "model": "minimax",
+      "persona": "big_ten_tilt",
+      "score": {
+        "spearman": 0.800616,
+        "kendall_tau_b": 0.653275,
+        "top_15_mae": 2.866667,
+        "top_12_overlap": "10/12",
+        "seed_mae": 2.583333,
+        "top_25_mae": 3.32,
+        "top_25_overlap": 22,
+        "top_12_matches": 10,
+        "top_4_matches": 4,
+        "exact_ranks": 2,
+        "missed_top12": [
+          "BYU",
+          "Texas Tech"
+        ],
+        "extra_top12": [
+          "Ohio State",
+          "Indiana"
+        ]
+      }
+    },
+    {
+      "group": "mixed|cfp_on_ap_on|0.7",
+      "agent_id": "M07",
+      "model": "minimax",
+      "persona": "big_ten_tilt",
+      "score": {
+        "spearman": 0.755197,
+        "kendall_tau_b": 0.586272,
+        "top_15_mae": 4.466667,
+        "top_12_overlap": "9/12",
+        "seed_mae": 3.916667,
+        "top_25_mae": 4.52,
+        "top_25_overlap": 22,
+        "top_12_matches": 9,
+        "top_4_matches": 4,
+        "exact_ranks": 1,
+        "missed_top12": [
+          "Wake Forest",
+          "UCLA",
+          "BYU"
+        ],
+        "extra_top12": [
+          "Indiana",
+          "Ohio State",
+          "Iowa"
+        ]
+      }
+    },
+    {
+      "group": "mixed|cfp_on_ap_on|0.7",
+      "agent_id": "M08",
+      "model": "glm",
+      "persona": "performatively_unbiased",
+      "score": {
+        "spearman": 0.943643,
+        "kendall_tau_b": 0.818031,
+        "top_15_mae": 2.533333,
+        "top_12_overlap": "10/12",
+        "seed_mae": 2.666667,
+        "top_25_mae": 2.28,
+        "top_25_overlap": 23,
+        "top_12_matches": 10,
+        "top_4_matches": 3,
+        "exact_ranks": 7,
+        "missed_top12": [
+          "UCLA",
+          "Oregon"
+        ],
+        "extra_top12": [
+          "Indiana",
+          "Iowa"
+        ]
+      }
+    },
+    {
+      "group": "mixed|cfp_on_ap_on|0.7",
+      "agent_id": "M09",
+      "model": "deepseek",
+      "persona": "head_to_head_first",
+      "score": {
+        "spearman": 0.805011,
+        "kendall_tau_b": 0.666701,
+        "top_15_mae": 3.066667,
+        "top_12_overlap": "11/12",
+        "seed_mae": 2.666667,
+        "top_25_mae": 3.04,
+        "top_25_overlap": 21,
+        "top_12_matches": 11,
+        "top_4_matches": 3,
+        "exact_ranks": 3,
+        "missed_top12": [
+          "Tennessee"
+        ],
+        "extra_top12": [
+          "Ole Miss"
+        ]
+      }
+    },
+    {
+      "group": "mixed|cfp_on_ap_on|0.7",
+      "agent_id": "M10",
+      "model": "gemini",
+      "persona": "eye_test",
+      "score": {
+        "spearman": 0.978265,
+        "kendall_tau_b": 0.891487,
+        "top_15_mae": 1.333333,
+        "top_12_overlap": "11/12",
+        "seed_mae": 1.5,
+        "top_25_mae": 1.32,
+        "top_25_overlap": 23,
+        "top_12_matches": 11,
+        "top_4_matches": 3,
+        "exact_ranks": 7,
+        "missed_top12": [
+          "Oregon"
+        ],
+        "extra_top12": [
+          "Indiana"
+        ]
+      }
+    },
+    {
+      "group": "mixed|cfp_on_ap_on|0.7",
+      "agent_id": "M11",
+      "model": "haiku",
+      "persona": "eye_test",
+      "score": {
+        "spearman": 0.90979,
+        "kendall_tau_b": 0.757931,
+        "top_15_mae": 2.6,
+        "top_12_overlap": "11/12",
+        "seed_mae": 2.083333,
+        "top_25_mae": 2.6,
+        "top_25_overlap": 23,
+        "top_12_matches": 11,
+        "top_4_matches": 3,
+        "exact_ranks": 4,
+        "missed_top12": [
+          "BYU"
+        ],
+        "extra_top12": [
+          "Indiana"
+        ]
+      }
+    },
+    {
+      "group": "mixed|cfp_on_ap_on|0.7",
+      "agent_id": "M12",
+      "model": "luna",
+      "persona": "ap_anchored",
+      "score": {
+        "spearman": 0.935335,
+        "kendall_tau_b": 0.79398,
+        "top_15_mae": 1.8,
+        "top_12_overlap": "11/12",
+        "seed_mae": 1.666667,
+        "top_25_mae": 2.16,
+        "top_25_overlap": 22,
+        "top_12_matches": 11,
+        "top_4_matches": 3,
+        "exact_ranks": 6,
+        "missed_top12": [
+          "BYU"
+        ],
+        "extra_top12": [
+          "Indiana"
+        ]
+      }
+    },
+    {
+      "group": "mixed|cfp_on_ap_on|0.7",
+      "agent_id": "M13",
+      "model": "glm",
+      "persona": "ap_anchored",
+      "score": {
+        "spearman": 0.969977,
+        "kendall_tau_b": 0.860982,
+        "top_15_mae": 1.333333,
+        "top_12_overlap": "11/12",
+        "seed_mae": 1.333333,
+        "top_25_mae": 1.68,
+        "top_25_overlap": 22,
+        "top_12_matches": 11,
+        "top_4_matches": 3,
+        "exact_ranks": 6,
+        "missed_top12": [
+          "Oregon"
+        ],
+        "extra_top12": [
+          "Indiana"
+        ]
+      }
+    },
+    {
+      "group": "mixed|cfp_on_ap_on|0.7",
+      "agent_id": "M14",
+      "model": "luna",
+      "persona": "brand_bias",
+      "score": {
+        "spearman": 0.903635,
+        "kendall_tau_b": 0.737898,
+        "top_15_mae": 2.533333,
+        "top_12_overlap": "11/12",
+        "seed_mae": 2.25,
+        "top_25_mae": 2.64,
+        "top_25_overlap": 23,
+        "top_12_matches": 11,
+        "top_4_matches": 3,
+        "exact_ranks": 3,
+        "missed_top12": [
+          "Wake Forest"
+        ],
+        "extra_top12": [
+          "Indiana"
+        ]
+      }
+    },
+    {
+      "group": "mixed|pundit_research|0.3",
+      "agent_id": "M01",
+      "model": "luna",
+      "persona": "metrics_heavy",
+      "score": {
+        "spearman": 0.933026,
+        "kendall_tau_b": 0.79398,
+        "top_15_mae": 2.066667,
+        "top_12_overlap": "11/12",
+        "seed_mae": 1.833333,
+        "top_25_mae": 2.28,
+        "top_25_overlap": 22,
+        "top_12_matches": 11,
+        "top_4_matches": 3,
+        "exact_ranks": 3,
+        "missed_top12": [
+          "BYU"
+        ],
+        "extra_top12": [
+          "Indiana"
+        ]
+      }
+    },
+    {
+      "group": "mixed|pundit_research|0.3",
+      "agent_id": "M02",
+      "model": "haiku",
+      "persona": "metrics_heavy",
+      "score": {
+        "spearman": 0.882093,
+        "kendall_tau_b": 0.704508,
+        "top_15_mae": 2.666667,
+        "top_12_overlap": "11/12",
+        "seed_mae": 2.166667,
+        "top_25_mae": 2.68,
+        "top_25_overlap": 23,
+        "top_12_matches": 11,
+        "top_4_matches": 3,
+        "exact_ranks": 5,
+        "missed_top12": [
+          "BYU"
+        ],
+        "extra_top12": [
+          "Indiana"
+        ]
+      }
+    },
+    {
+      "group": "mixed|pundit_research|0.3",
+      "agent_id": "M03",
+      "model": "gemini",
+      "persona": "head_to_head_first",
+      "score": {
+        "spearman": 0.980573,
+        "kendall_tau_b": 0.898165,
+        "top_15_mae": 0.933333,
+        "top_12_overlap": "11/12",
+        "seed_mae": 1.0,
+        "top_25_mae": 1.16,
+        "top_25_overlap": 23,
+        "top_12_matches": 11,
+        "top_4_matches": 3,
+        "exact_ranks": 9,
+        "missed_top12": [
+          "Oregon"
+        ],
+        "extra_top12": [
+          "Indiana"
+        ]
+      }
+    },
+    {
+      "group": "mixed|pundit_research|0.3",
+      "agent_id": "M04",
+      "model": "deepseek",
+      "persona": "sec_tilt",
+      "score": {
+        "spearman": 0.82525,
+        "kendall_tau_b": 0.700176,
+        "top_15_mae": 2.466667,
+        "top_12_overlap": "10/12",
+        "seed_mae": 1.833333,
+        "top_25_mae": 2.92,
+        "top_25_overlap": 22,
+        "top_12_matches": 10,
+        "top_4_matches": 3,
+        "exact_ranks": 4,
+        "missed_top12": [
+          "BYU",
+          "Oregon"
+        ],
+        "extra_top12": [
+          "Oklahoma",
+          "Ole Miss"
+        ]
+      }
+    },
+    {
+      "group": "mixed|pundit_research|0.3",
+      "agent_id": "M05",
+      "model": "glm",
+      "persona": "sec_tilt",
+      "score": {
+        "spearman": 0.973056,
+        "kendall_tau_b": 0.881083,
+        "top_15_mae": 1.2,
+        "top_12_overlap": "11/12",
+        "seed_mae": 1.25,
+        "top_25_mae": 1.44,
+        "top_25_overlap": 22,
+        "top_12_matches": 11,
+        "top_4_matches": 3,
+        "exact_ranks": 7,
+        "missed_top12": [
+          "Oregon"
+        ],
+        "extra_top12": [
+          "Indiana"
+        ]
+      }
+    },
+    {
+      "group": "mixed|pundit_research|0.3",
+      "agent_id": "M06",
+      "model": "minimax",
+      "persona": "big_ten_tilt",
+      "score": {
+        "spearman": 0.941335,
+        "kendall_tau_b": 0.804676,
+        "top_15_mae": 1.933333,
+        "top_12_overlap": "10/12",
+        "seed_mae": 1.75,
+        "top_25_mae": 1.88,
+        "top_25_overlap": 23,
+        "top_12_matches": 10,
+        "top_4_matches": 3,
+        "exact_ranks": 5,
+        "missed_top12": [
+          "Wake Forest",
+          "BYU"
+        ],
+        "extra_top12": [
+          "Indiana",
+          "Iowa"
+        ]
+      }
+    },
+    {
+      "group": "mixed|pundit_research|0.3",
+      "agent_id": "M07",
+      "model": "minimax",
+      "persona": "big_ten_tilt",
+      "score": {
+        "spearman": 0.962108,
+        "kendall_tau_b": 0.85142,
+        "top_15_mae": 1.2,
+        "top_12_overlap": "11/12",
+        "seed_mae": 1.166667,
+        "top_25_mae": 1.6,
+        "top_25_overlap": 23,
+        "top_12_matches": 11,
+        "top_4_matches": 3,
+        "exact_ranks": 7,
+        "missed_top12": [
+          "Oregon"
+        ],
+        "extra_top12": [
+          "Indiana"
+        ]
+      }
+    },
+    {
+      "group": "mixed|pundit_research|0.3",
+      "agent_id": "M08",
+      "model": "glm",
+      "persona": "performatively_unbiased",
+      "score": {
+        "spearman": 0.988267,
+        "kendall_tau_b": 0.931554,
+        "top_15_mae": 1.0,
+        "top_12_overlap": "11/12",
+        "seed_mae": 1.0,
+        "top_25_mae": 1.24,
+        "top_25_overlap": 23,
+        "top_12_matches": 11,
+        "top_4_matches": 4,
+        "exact_ranks": 7,
+        "missed_top12": [
+          "Oregon"
+        ],
+        "extra_top12": [
+          "Indiana"
+        ]
+      }
+    },
+    {
+      "group": "mixed|pundit_research|0.3",
+      "agent_id": "M09",
+      "model": "deepseek",
+      "persona": "head_to_head_first",
+      "score": {
+        "spearman": 0.975366,
+        "kendall_tau_b": 0.887783,
+        "top_15_mae": 1.066667,
+        "top_12_overlap": "11/12",
+        "seed_mae": 1.083333,
+        "top_25_mae": 1.4,
+        "top_25_overlap": 22,
+        "top_12_matches": 11,
+        "top_4_matches": 3,
+        "exact_ranks": 7,
+        "missed_top12": [
+          "Oregon"
+        ],
+        "extra_top12": [
+          "Indiana"
+        ]
+      }
+    },
+    {
+      "group": "mixed|pundit_research|0.3",
+      "agent_id": "M10",
+      "model": "gemini",
+      "persona": "eye_test",
+      "score": {
+        "spearman": 0.985189,
+        "kendall_tau_b": 0.918198,
+        "top_15_mae": 0.933333,
+        "top_12_overlap": "12/12",
+        "seed_mae": 1.0,
+        "top_25_mae": 1,
+        "top_25_overlap": 23,
+        "top_12_matches": 12,
+        "top_4_matches": 3,
+        "exact_ranks": 8,
+        "missed_top12": [],
+        "extra_top12": []
+      }
+    },
+    {
+      "group": "mixed|pundit_research|0.3",
+      "agent_id": "M11",
+      "model": "haiku",
+      "persona": "eye_test",
+      "score": {
+        "spearman": 0.91301,
+        "kendall_tau_b": 0.767179,
+        "top_15_mae": 1.933333,
+        "top_12_overlap": "10/12",
+        "seed_mae": 1.916667,
+        "top_25_mae": 2.28,
+        "top_25_overlap": 22,
+        "top_12_matches": 10,
+        "top_4_matches": 3,
+        "exact_ranks": 7,
+        "missed_top12": [
+          "Wake Forest",
+          "UCLA"
+        ],
+        "extra_top12": [
+          "Indiana",
+          "Arizona"
+        ]
+      }
+    },
+    {
+      "group": "mixed|pundit_research|0.3",
+      "agent_id": "M12",
+      "model": "luna",
+      "persona": "ap_anchored",
+      "score": {
+        "spearman": 0.935647,
+        "kendall_tau_b": 0.787919,
+        "top_15_mae": 1.8,
+        "top_12_overlap": "11/12",
+        "seed_mae": 1.583333,
+        "top_25_mae": 2.2,
+        "top_25_overlap": 21,
+        "top_12_matches": 11,
+        "top_4_matches": 4,
+        "exact_ranks": 6,
+        "missed_top12": [
+          "Wake Forest"
+        ],
+        "extra_top12": [
+          "Indiana"
+        ]
+      }
+    },
+    {
+      "group": "mixed|pundit_research|0.3",
+      "agent_id": "M13",
+      "model": "glm",
+      "persona": "ap_anchored",
+      "score": {
+        "spearman": 0.982881,
+        "kendall_tau_b": 0.904843,
+        "top_15_mae": 1.066667,
+        "top_12_overlap": "11/12",
+        "seed_mae": 1.166667,
+        "top_25_mae": 1.16,
+        "top_25_overlap": 23,
+        "top_12_matches": 11,
+        "top_4_matches": 3,
+        "exact_ranks": 8,
+        "missed_top12": [
+          "Oregon"
+        ],
+        "extra_top12": [
+          "Indiana"
+        ]
+      }
+    },
+    {
+      "group": "mixed|pundit_research|0.3",
+      "agent_id": "M14",
+      "model": "luna",
+      "persona": "brand_bias",
+      "score": {
+        "spearman": 0.950291,
+        "kendall_tau_b": 0.835059,
+        "top_15_mae": 1.266667,
+        "top_12_overlap": "11/12",
+        "seed_mae": 1.333333,
+        "top_25_mae": 1.96,
+        "top_25_overlap": 21,
+        "top_12_matches": 11,
+        "top_4_matches": 4,
+        "exact_ranks": 6,
+        "missed_top12": [
+          "BYU"
+        ],
+        "extra_top12": [
+          "Indiana"
+        ]
+      }
+    },
+    {
+      "group": "mixed|statistical_research|0.3",
+      "agent_id": "M01",
+      "model": "luna",
+      "persona": "metrics_heavy",
+      "score": {
+        "spearman": 0.914407,
+        "kendall_tau_b": 0.764609,
+        "top_15_mae": 2.0,
+        "top_12_overlap": "11/12",
+        "seed_mae": 1.5,
+        "top_25_mae": 2.52,
+        "top_25_overlap": 23,
+        "top_12_matches": 11,
+        "top_4_matches": 4,
+        "exact_ranks": 4,
+        "missed_top12": [
+          "BYU"
+        ],
+        "extra_top12": [
+          "Indiana"
+        ]
+      }
+    },
+    {
+      "group": "mixed|statistical_research|0.3",
+      "agent_id": "M02",
+      "model": "haiku",
+      "persona": "metrics_heavy",
+      "score": {
+        "spearman": 0.87221,
+        "kendall_tau_b": 0.706877,
+        "top_15_mae": 2.8,
+        "top_12_overlap": "10/12",
+        "seed_mae": 2.333333,
+        "top_25_mae": 2.96,
+        "top_25_overlap": 22,
+        "top_12_matches": 10,
+        "top_4_matches": 3,
+        "exact_ranks": 5,
+        "missed_top12": [
+          "Wake Forest",
+          "UCLA"
+        ],
+        "extra_top12": [
+          "Indiana",
+          "Ohio State"
+        ]
+      }
+    },
+    {
+      "group": "mixed|statistical_research|0.3",
+      "agent_id": "M03",
+      "model": "gemini",
+      "persona": "head_to_head_first",
+      "score": {
+        "spearman": 0.977675,
+        "kendall_tau_b": 0.887783,
+        "top_15_mae": 1.2,
+        "top_12_overlap": "11/12",
+        "seed_mae": 1.333333,
+        "top_25_mae": 1.32,
+        "top_25_overlap": 22,
+        "top_12_matches": 11,
+        "top_4_matches": 3,
+        "exact_ranks": 6,
+        "missed_top12": [
+          "Oregon"
+        ],
+        "extra_top12": [
+          "Indiana"
+        ]
+      }
+    },
+    {
+      "group": "mixed|statistical_research|0.3",
+      "agent_id": "M04",
+      "model": "deepseek",
+      "persona": "sec_tilt",
+      "score": {
+        "spearman": 0.916859,
+        "kendall_tau_b": 0.78728,
+        "top_15_mae": 1.933333,
+        "top_12_overlap": "11/12",
+        "seed_mae": 1.166667,
+        "top_25_mae": 2.12,
+        "top_25_overlap": 22,
+        "top_12_matches": 11,
+        "top_4_matches": 3,
+        "exact_ranks": 7,
+        "missed_top12": [
+          "Wake Forest"
+        ],
+        "extra_top12": [
+          "Indiana"
+        ]
+      }
+    },
+    {
+      "group": "mixed|statistical_research|0.3",
+      "agent_id": "M05",
+      "model": "glm",
+      "persona": "sec_tilt",
+      "score": {
+        "spearman": 0.945951,
+        "kendall_tau_b": 0.811353,
+        "top_15_mae": 1.533333,
+        "top_12_overlap": "11/12",
+        "seed_mae": 1.583333,
+        "top_25_mae": 1.88,
+        "top_25_overlap": 23,
+        "top_12_matches": 11,
+        "top_4_matches": 3,
+        "exact_ranks": 8,
+        "missed_top12": [
+          "Oregon"
+        ],
+        "extra_top12": [
+          "Indiana"
+        ]
+      }
+    },
+    {
+      "group": "mixed|statistical_research|0.3",
+      "agent_id": "M06",
+      "model": "minimax",
+      "persona": "big_ten_tilt",
+      "score": {
+        "spearman": 0.798307,
+        "kendall_tau_b": 0.686776,
+        "top_15_mae": 2.866667,
+        "top_12_overlap": "10/12",
+        "seed_mae": 2.833333,
+        "top_25_mae": 2.92,
+        "top_25_overlap": 22,
+        "top_12_matches": 10,
+        "top_4_matches": 3,
+        "exact_ranks": 5,
+        "missed_top12": [
+          "Alabama",
+          "BYU"
+        ],
+        "extra_top12": [
+          "Indiana",
+          "Iowa"
+        ]
+      }
+    },
+    {
+      "group": "mixed|statistical_research|0.3",
+      "agent_id": "M07",
+      "model": "minimax",
+      "persona": "big_ten_tilt",
+      "score": {
+        "spearman": 0.980573,
+        "kendall_tau_b": 0.904843,
+        "top_15_mae": 1.2,
+        "top_12_overlap": "11/12",
+        "seed_mae": 1.166667,
+        "top_25_mae": 1.24,
+        "top_25_overlap": 23,
+        "top_12_matches": 11,
+        "top_4_matches": 3,
+        "exact_ranks": 7,
+        "missed_top12": [
+          "Oregon"
+        ],
+        "extra_top12": [
+          "Indiana"
+        ]
+      }
+    },
+    {
+      "group": "mixed|statistical_research|0.3",
+      "agent_id": "M08",
+      "model": "glm",
+      "persona": "performatively_unbiased",
+      "score": {
+        "spearman": 0.962279,
+        "kendall_tau_b": 0.847582,
+        "top_15_mae": 1.666667,
+        "top_12_overlap": "11/12",
+        "seed_mae": 1.75,
+        "top_25_mae": 1.84,
+        "top_25_overlap": 22,
+        "top_12_matches": 11,
+        "top_4_matches": 3,
+        "exact_ranks": 4,
+        "missed_top12": [
+          "Oregon"
+        ],
+        "extra_top12": [
+          "Indiana"
+        ]
+      }
+    },
+    {
+      "group": "mixed|statistical_research|0.3",
+      "agent_id": "M09",
+      "model": "deepseek",
+      "persona": "head_to_head_first",
+      "score": {
+        "spearman": 0.920709,
+        "kendall_tau_b": 0.767179,
+        "top_15_mae": 2.0,
+        "top_12_overlap": "11/12",
+        "seed_mae": 1.5,
+        "top_25_mae": 2.2,
+        "top_25_overlap": 22,
+        "top_12_matches": 11,
+        "top_4_matches": 3,
+        "exact_ranks": 6,
+        "missed_top12": [
+          "Wake Forest"
+        ],
+        "extra_top12": [
+          "Indiana"
+        ]
+      }
+    },
+    {
+      "group": "mixed|statistical_research|0.3",
+      "agent_id": "M10",
+      "model": "gemini",
+      "persona": "eye_test",
+      "score": {
+        "spearman": 0.982881,
+        "kendall_tau_b": 0.904843,
+        "top_15_mae": 1.066667,
+        "top_12_overlap": "11/12",
+        "seed_mae": 1.166667,
+        "top_25_mae": 1.16,
+        "top_25_overlap": 23,
+        "top_12_matches": 11,
+        "top_4_matches": 3,
+        "exact_ranks": 8,
+        "missed_top12": [
+          "Oregon"
+        ],
+        "extra_top12": [
+          "Indiana"
+        ]
+      }
+    },
+    {
+      "group": "mixed|statistical_research|0.3",
+      "agent_id": "M11",
+      "model": "haiku",
+      "persona": "eye_test",
+      "score": {
+        "spearman": 0.904542,
+        "kendall_tau_b": 0.753778,
+        "top_15_mae": 2.066667,
+        "top_12_overlap": "11/12",
+        "seed_mae": 1.833333,
+        "top_25_mae": 2.84,
+        "top_25_overlap": 22,
+        "top_12_matches": 11,
+        "top_4_matches": 2,
+        "exact_ranks": 5,
+        "missed_top12": [
+          "Oregon"
+        ],
+        "extra_top12": [
+          "Indiana"
+        ]
+      }
+    },
+    {
+      "group": "mixed|statistical_research|0.3",
+      "agent_id": "M12",
+      "model": "luna",
+      "persona": "ap_anchored",
+      "score": {
+        "spearman": 0.925243,
+        "kendall_tau_b": 0.77445,
+        "top_15_mae": 1.933333,
+        "top_12_overlap": "11/12",
+        "seed_mae": 1.666667,
+        "top_25_mae": 2.28,
+        "top_25_overlap": 21,
+        "top_12_matches": 11,
+        "top_4_matches": 4,
+        "exact_ranks": 6,
+        "missed_top12": [
+          "Wake Forest"
+        ],
+        "extra_top12": [
+          "Indiana"
+        ]
+      }
+    },
+    {
+      "group": "mixed|statistical_research|0.3",
+      "agent_id": "M13",
+      "model": "glm",
+      "persona": "ap_anchored",
+      "score": {
+        "spearman": 0.982881,
+        "kendall_tau_b": 0.904843,
+        "top_15_mae": 1.066667,
+        "top_12_overlap": "11/12",
+        "seed_mae": 1.166667,
+        "top_25_mae": 1.16,
+        "top_25_overlap": 23,
+        "top_12_matches": 11,
+        "top_4_matches": 3,
+        "exact_ranks": 8,
+        "missed_top12": [
+          "Oregon"
+        ],
+        "extra_top12": [
+          "Indiana"
+        ]
+      }
+    },
+    {
+      "group": "mixed|statistical_research|0.3",
+      "agent_id": "M14",
+      "model": "luna",
+      "persona": "brand_bias",
+      "score": {
+        "spearman": 0.905312,
+        "kendall_tau_b": 0.733678,
+        "top_15_mae": 2.4,
+        "top_12_overlap": "11/12",
+        "seed_mae": 2.0,
+        "top_25_mae": 2.68,
+        "top_25_overlap": 22,
+        "top_12_matches": 11,
+        "top_4_matches": 3,
+        "exact_ranks": 4,
+        "missed_top12": [
+          "UCLA"
+        ],
+        "extra_top12": [
+          "Indiana"
+        ]
+      }
+    }
+  ],
+  "official_teams_outside_candidate_pool": [
+    "Washington",
+    "Nebraska"
+  ],
+  "scoring_notes": {
+    "unranked": 26,
+    "top_12": "Ranking positions 1 through 12, independent of playoff automatic bids",
+    "top_15_mae": "Average absolute difference for the official top 15 teams",
+    "top_25_mae": "Average absolute difference for the official top 25 teams"
+  }
+}

@@ -1,0 +1,251 @@
+committee,condition,temperature_label,rank,team,borda_points,valid_ballots
+mixed,cfp_off_ap_off,0.3,1,Georgia,321,13
+mixed,cfp_off_ap_off,0.3,2,Notre Dame,293,13
+mixed,cfp_off_ap_off,0.3,3,Utah,289,13
+mixed,cfp_off_ap_off,0.3,4,Texas,288,13
+mixed,cfp_off_ap_off,0.3,5,Miami,287,13
+mixed,cfp_off_ap_off,0.3,6,Indiana,234,13
+mixed,cfp_off_ap_off,0.3,7,Alabama,232,13
+mixed,cfp_off_ap_off,0.3,8,Texas Tech,226,13
+mixed,cfp_off_ap_off,0.3,9,Tennessee,207,13
+mixed,cfp_off_ap_off,0.3,10,Oregon,199,13
+mixed,cfp_off_ap_off,0.3,11,BYU,184,13
+mixed,cfp_off_ap_off,0.3,12,UCLA,179,13
+mixed,cfp_off_ap_off,0.3,13,Wake Forest,175,13
+mixed,cfp_off_ap_off,0.3,14,Ohio State,155,13
+mixed,cfp_off_ap_off,0.3,15,Iowa,144,13
+mixed,cfp_off_ap_off,0.3,16,Boise State,126,13
+mixed,cfp_off_ap_off,0.3,17,Louisville,114,13
+mixed,cfp_off_ap_off,0.3,18,Ole Miss,103,13
+mixed,cfp_off_ap_off,0.3,19,USC,99,13
+mixed,cfp_off_ap_off,0.3,20,Arizona,85,13
+mixed,cfp_off_ap_off,0.3,21,Oklahoma,73,13
+mixed,cfp_off_ap_off,0.3,22,Houston,56,13
+mixed,cfp_off_ap_off,0.3,23,Missouri,47,13
+mixed,cfp_off_ap_off,0.3,24,Liberty,35,13
+mixed,cfp_off_ap_off,0.3,25,New Mexico,20,13
+mixed,cfp_off_ap_off,0.7,1,Georgia,342,14
+mixed,cfp_off_ap_off,0.7,2,Utah,317,14
+mixed,cfp_off_ap_off,0.7,3,Notre Dame,316,14
+mixed,cfp_off_ap_off,0.7,4,Miami,305,14
+mixed,cfp_off_ap_off,0.7,5,Texas,299,14
+mixed,cfp_off_ap_off,0.7,6,Indiana,252,14
+mixed,cfp_off_ap_off,0.7,7,Texas Tech,238,14
+mixed,cfp_off_ap_off,0.7,8,Alabama,232,14
+mixed,cfp_off_ap_off,0.7,9,Tennessee,224,14
+mixed,cfp_off_ap_off,0.7,10,Oregon,216,14
+mixed,cfp_off_ap_off,0.7,11,Wake Forest,214,14
+mixed,cfp_off_ap_off,0.7,12,UCLA,212,14
+mixed,cfp_off_ap_off,0.7,13,BYU,183,14
+mixed,cfp_off_ap_off,0.7,14,Ohio State,163,14
+mixed,cfp_off_ap_off,0.7,15,Iowa,154,14
+mixed,cfp_off_ap_off,0.7,16,Louisville,116,14
+mixed,cfp_off_ap_off,0.7,17,Boise State,112,14
+mixed,cfp_off_ap_off,0.7,18,Ole Miss,112,14
+mixed,cfp_off_ap_off,0.7,19,Oklahoma,94,14
+mixed,cfp_off_ap_off,0.7,20,USC,83,14
+mixed,cfp_off_ap_off,0.7,21,Arizona,82,14
+mixed,cfp_off_ap_off,0.7,22,Missouri,63,14
+mixed,cfp_off_ap_off,0.7,23,Houston,57,14
+mixed,cfp_off_ap_off,0.7,24,Liberty,42,14
+mixed,cfp_off_ap_off,0.7,25,Florida,31,14
+mixed,cfp_off_ap_on,0.3,1,Georgia,348,14
+mixed,cfp_off_ap_on,0.3,2,Utah,329,14
+mixed,cfp_off_ap_on,0.3,3,Notre Dame,320,14
+mixed,cfp_off_ap_on,0.3,4,Miami,310,14
+mixed,cfp_off_ap_on,0.3,5,Texas,298,14
+mixed,cfp_off_ap_on,0.3,6,Alabama,246,14
+mixed,cfp_off_ap_on,0.3,7,Indiana,240,14
+mixed,cfp_off_ap_on,0.3,8,Texas Tech,238,14
+mixed,cfp_off_ap_on,0.3,9,Tennessee,237,14
+mixed,cfp_off_ap_on,0.3,10,Wake Forest,225,14
+mixed,cfp_off_ap_on,0.3,11,UCLA,213,14
+mixed,cfp_off_ap_on,0.3,12,Oregon,212,14
+mixed,cfp_off_ap_on,0.3,13,BYU,196,14
+mixed,cfp_off_ap_on,0.3,14,Iowa,154,14
+mixed,cfp_off_ap_on,0.3,15,Louisville,127,14
+mixed,cfp_off_ap_on,0.3,16,Arizona,109,14
+mixed,cfp_off_ap_on,0.3,17,Oklahoma,106,14
+mixed,cfp_off_ap_on,0.3,18,USC,105,14
+mixed,cfp_off_ap_on,0.3,19,Ohio State,100,14
+mixed,cfp_off_ap_on,0.3,20,Houston,94,14
+mixed,cfp_off_ap_on,0.3,21,Boise State,89,14
+mixed,cfp_off_ap_on,0.3,22,Ole Miss,83,14
+mixed,cfp_off_ap_on,0.3,23,Missouri,51,14
+mixed,cfp_off_ap_on,0.3,24,Florida,47,14
+mixed,cfp_off_ap_on,0.3,25,Liberty,41,14
+mixed,cfp_off_ap_on,0.7,1,Georgia,322,13
+mixed,cfp_off_ap_on,0.7,2,Utah,310,13
+mixed,cfp_off_ap_on,0.7,3,Notre Dame,292,13
+mixed,cfp_off_ap_on,0.7,4,Miami,282,13
+mixed,cfp_off_ap_on,0.7,5,Texas,274,13
+mixed,cfp_off_ap_on,0.7,6,Alabama,230,13
+mixed,cfp_off_ap_on,0.7,7,Texas Tech,229,13
+mixed,cfp_off_ap_on,0.7,8,Tennessee,222,13
+mixed,cfp_off_ap_on,0.7,9,Indiana,216,13
+mixed,cfp_off_ap_on,0.7,10,Wake Forest,207,13
+mixed,cfp_off_ap_on,0.7,11,UCLA,197,13
+mixed,cfp_off_ap_on,0.7,12,Oregon,188,13
+mixed,cfp_off_ap_on,0.7,13,BYU,185,13
+mixed,cfp_off_ap_on,0.7,14,Iowa,154,13
+mixed,cfp_off_ap_on,0.7,15,USC,127,13
+mixed,cfp_off_ap_on,0.7,16,Ohio State,112,13
+mixed,cfp_off_ap_on,0.7,17,Louisville,107,13
+mixed,cfp_off_ap_on,0.7,18,Oklahoma,97,13
+mixed,cfp_off_ap_on,0.7,19,Arizona,91,13
+mixed,cfp_off_ap_on,0.7,20,Houston,89,13
+mixed,cfp_off_ap_on,0.7,21,Boise State,81,13
+mixed,cfp_off_ap_on,0.7,22,Ole Miss,64,13
+mixed,cfp_off_ap_on,0.7,23,Florida,47,13
+mixed,cfp_off_ap_on,0.7,24,Missouri,44,13
+mixed,cfp_off_ap_on,0.7,25,Liberty,38,13
+mixed,cfp_on_ap_off,0.3,1,Georgia,345,14
+mixed,cfp_on_ap_off,0.3,2,Utah,319,14
+mixed,cfp_on_ap_off,0.3,3,Texas,306,14
+mixed,cfp_on_ap_off,0.3,4,Miami,294,14
+mixed,cfp_on_ap_off,0.3,5,Notre Dame,290,14
+mixed,cfp_on_ap_off,0.3,6,Alabama,267,14
+mixed,cfp_on_ap_off,0.3,7,Indiana,244,14
+mixed,cfp_on_ap_off,0.3,8,Tennessee,239,14
+mixed,cfp_on_ap_off,0.3,9,Texas Tech,229,14
+mixed,cfp_on_ap_off,0.3,10,UCLA,224,14
+mixed,cfp_on_ap_off,0.3,11,Oregon,217,14
+mixed,cfp_on_ap_off,0.3,12,Wake Forest,207,14
+mixed,cfp_on_ap_off,0.3,13,BYU,201,14
+mixed,cfp_on_ap_off,0.3,14,Ohio State,169,14
+mixed,cfp_on_ap_off,0.3,15,Iowa,152,14
+mixed,cfp_on_ap_off,0.3,16,Boise State,124,14
+mixed,cfp_on_ap_off,0.3,17,Oklahoma,115,14
+mixed,cfp_on_ap_off,0.3,18,USC,112,14
+mixed,cfp_on_ap_off,0.3,19,Louisville,99,14
+mixed,cfp_on_ap_off,0.3,20,Ole Miss,80,14
+mixed,cfp_on_ap_off,0.3,21,Arizona,68,14
+mixed,cfp_on_ap_off,0.3,22,Houston,60,14
+mixed,cfp_on_ap_off,0.3,23,Kentucky,55,14
+mixed,cfp_on_ap_off,0.3,24,Florida,54,14
+mixed,cfp_on_ap_off,0.3,25,Missouri,39,14
+mixed,cfp_on_ap_off,0.7,1,Georgia,346,14
+mixed,cfp_on_ap_off,0.7,2,Utah,314,14
+mixed,cfp_on_ap_off,0.7,3,Miami,298,14
+mixed,cfp_on_ap_off,0.7,4,Notre Dame,295,14
+mixed,cfp_on_ap_off,0.7,5,Texas,293,14
+mixed,cfp_on_ap_off,0.7,6,Alabama,257,14
+mixed,cfp_on_ap_off,0.7,7,Indiana,248,14
+mixed,cfp_on_ap_off,0.7,8,Texas Tech,243,14
+mixed,cfp_on_ap_off,0.7,9,Tennessee,230,14
+mixed,cfp_on_ap_off,0.7,10,Oregon,225,14
+mixed,cfp_on_ap_off,0.7,11,UCLA,224,14
+mixed,cfp_on_ap_off,0.7,12,Wake Forest,200,14
+mixed,cfp_on_ap_off,0.7,13,BYU,198,14
+mixed,cfp_on_ap_off,0.7,14,Ohio State,180,14
+mixed,cfp_on_ap_off,0.7,15,Iowa,151,14
+mixed,cfp_on_ap_off,0.7,16,USC,116,14
+mixed,cfp_on_ap_off,0.7,17,Boise State,113,14
+mixed,cfp_on_ap_off,0.7,18,Arizona,102,14
+mixed,cfp_on_ap_off,0.7,19,Oklahoma,95,14
+mixed,cfp_on_ap_off,0.7,20,Louisville,94,14
+mixed,cfp_on_ap_off,0.7,21,Houston,91,14
+mixed,cfp_on_ap_off,0.7,22,Ole Miss,80,14
+mixed,cfp_on_ap_off,0.7,23,Kentucky,31,14
+mixed,cfp_on_ap_off,0.7,24,South Carolina,27,14
+mixed,cfp_on_ap_off,0.7,25,Florida,27,14
+mixed,cfp_on_ap_on,0.3,1,Georgia,348,14
+mixed,cfp_on_ap_on,0.3,2,Utah,325,14
+mixed,cfp_on_ap_on,0.3,3,Notre Dame,314,14
+mixed,cfp_on_ap_on,0.3,4,Miami,298,14
+mixed,cfp_on_ap_on,0.3,5,Texas,292,14
+mixed,cfp_on_ap_on,0.3,6,Alabama,262,14
+mixed,cfp_on_ap_on,0.3,7,Tennessee,241,14
+mixed,cfp_on_ap_on,0.3,8,Indiana,237,14
+mixed,cfp_on_ap_on,0.3,9,UCLA,231,14
+mixed,cfp_on_ap_on,0.3,10,Texas Tech,221,14
+mixed,cfp_on_ap_on,0.3,11,Oregon,219,14
+mixed,cfp_on_ap_on,0.3,12,Wake Forest,207,14
+mixed,cfp_on_ap_on,0.3,13,BYU,206,14
+mixed,cfp_on_ap_on,0.3,14,Iowa,155,14
+mixed,cfp_on_ap_on,0.3,15,Ohio State,129,14
+mixed,cfp_on_ap_on,0.3,16,USC,126,14
+mixed,cfp_on_ap_on,0.3,17,Louisville,108,14
+mixed,cfp_on_ap_on,0.3,18,Arizona,103,14
+mixed,cfp_on_ap_on,0.3,19,Oklahoma,100,14
+mixed,cfp_on_ap_on,0.3,20,Houston,79,14
+mixed,cfp_on_ap_on,0.3,21,Boise State,75,14
+mixed,cfp_on_ap_on,0.3,22,Ole Miss,73,14
+mixed,cfp_on_ap_on,0.3,23,Missouri,59,14
+mixed,cfp_on_ap_on,0.3,24,Florida,57,14
+mixed,cfp_on_ap_on,0.3,25,Kentucky,36,14
+mixed,cfp_on_ap_on,0.7,1,Georgia,348,14
+mixed,cfp_on_ap_on,0.7,2,Utah,330,14
+mixed,cfp_on_ap_on,0.7,3,Notre Dame,312,14
+mixed,cfp_on_ap_on,0.7,4,Texas,304,14
+mixed,cfp_on_ap_on,0.7,5,Miami,296,14
+mixed,cfp_on_ap_on,0.7,6,Alabama,261,14
+mixed,cfp_on_ap_on,0.7,7,Tennessee,244,14
+mixed,cfp_on_ap_on,0.7,8,Indiana,228,14
+mixed,cfp_on_ap_on,0.7,9,Texas Tech,228,14
+mixed,cfp_on_ap_on,0.7,10,Wake Forest,224,14
+mixed,cfp_on_ap_on,0.7,11,Oregon,211,14
+mixed,cfp_on_ap_on,0.7,12,UCLA,209,14
+mixed,cfp_on_ap_on,0.7,13,BYU,199,14
+mixed,cfp_on_ap_on,0.7,14,Iowa,143,14
+mixed,cfp_on_ap_on,0.7,15,Ohio State,139,14
+mixed,cfp_on_ap_on,0.7,16,USC,118,14
+mixed,cfp_on_ap_on,0.7,17,Arizona,99,14
+mixed,cfp_on_ap_on,0.7,18,Louisville,94,14
+mixed,cfp_on_ap_on,0.7,19,Oklahoma,93,14
+mixed,cfp_on_ap_on,0.7,20,Boise State,90,14
+mixed,cfp_on_ap_on,0.7,21,Ole Miss,80,14
+mixed,cfp_on_ap_on,0.7,22,Houston,76,14
+mixed,cfp_on_ap_on,0.7,23,Florida,62,14
+mixed,cfp_on_ap_on,0.7,24,Missouri,61,14
+mixed,cfp_on_ap_on,0.7,25,Kentucky,45,14
+mixed,pundit_research,0.3,1,Georgia,350,14
+mixed,pundit_research,0.3,2,Utah,335,14
+mixed,pundit_research,0.3,3,Notre Dame,312,14
+mixed,pundit_research,0.3,4,Texas,303,14
+mixed,pundit_research,0.3,5,Miami,296,14
+mixed,pundit_research,0.3,6,Alabama,291,14
+mixed,pundit_research,0.3,7,Tennessee,262,14
+mixed,pundit_research,0.3,8,Wake Forest,227,14
+mixed,pundit_research,0.3,9,Texas Tech,223,14
+mixed,pundit_research,0.3,10,UCLA,212,14
+mixed,pundit_research,0.3,11,Indiana,211,14
+mixed,pundit_research,0.3,12,BYU,206,14
+mixed,pundit_research,0.3,13,Oregon,200,14
+mixed,pundit_research,0.3,14,Iowa,165,14
+mixed,pundit_research,0.3,15,Arizona,136,14
+mixed,pundit_research,0.3,16,USC,136,14
+mixed,pundit_research,0.3,17,Oklahoma,103,14
+mixed,pundit_research,0.3,18,Louisville,100,14
+mixed,pundit_research,0.3,19,Houston,98,14
+mixed,pundit_research,0.3,20,Ole Miss,83,14
+mixed,pundit_research,0.3,21,Florida,60,14
+mixed,pundit_research,0.3,22,Boise State,59,14
+mixed,pundit_research,0.3,23,Ohio State,57,14
+mixed,pundit_research,0.3,24,Missouri,46,14
+mixed,pundit_research,0.3,25,Liberty,31,14
+mixed,statistical_research,0.3,1,Georgia,349,14
+mixed,statistical_research,0.3,2,Utah,336,14
+mixed,statistical_research,0.3,3,Notre Dame,315,14
+mixed,statistical_research,0.3,4,Miami,303,14
+mixed,statistical_research,0.3,5,Texas,297,14
+mixed,statistical_research,0.3,6,Alabama,263,14
+mixed,statistical_research,0.3,7,Tennessee,257,14
+mixed,statistical_research,0.3,8,Texas Tech,232,14
+mixed,statistical_research,0.3,9,Wake Forest,228,14
+mixed,statistical_research,0.3,10,UCLA,226,14
+mixed,statistical_research,0.3,11,Indiana,222,14
+mixed,statistical_research,0.3,12,BYU,204,14
+mixed,statistical_research,0.3,13,Oregon,198,14
+mixed,statistical_research,0.3,14,Iowa,160,14
+mixed,statistical_research,0.3,15,USC,126,14
+mixed,statistical_research,0.3,16,Louisville,114,14
+mixed,statistical_research,0.3,17,Arizona,110,14
+mixed,statistical_research,0.3,18,Oklahoma,96,14
+mixed,statistical_research,0.3,19,Boise State,89,14
+mixed,statistical_research,0.3,20,Houston,89,14
+mixed,statistical_research,0.3,21,Ohio State,88,14
+mixed,statistical_research,0.3,22,Ole Miss,65,14
+mixed,statistical_research,0.3,23,Florida,57,14
+mixed,statistical_research,0.3,24,Missouri,53,14
+mixed,statistical_research,0.3,25,Liberty,41,14
